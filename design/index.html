@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="no">
 <head>
-  <title>PIAO - DESIGN</title>
+  <title>CHAYANON - DESIGN</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
@@ -27,7 +27,7 @@
 <div class="container text-center">
   <br /><br /><br />
 
-<h1>INTERIOR DESIGN</h1>
+<h1>DESIGN</h1>
 <br />
 <!--<p>We do architectural design for a wide range of buildings, including 
 <a href="/category/bolig/">private homes</a> (interior), 
@@ -38,28 +38,79 @@ Additionally, we do <a href="/category/products">product and furtniture design</
 <p><span class="catLink" ng-click="currentType = undefined">All</span>&nbsp;|&nbsp;
 <span ng-repeat="myType in types"><span class="catLink" ng-click="$parent.currentType = myType">{{myType}}</span>&nbsp;|&nbsp;</span></p>
 <br />
-  <div class="row">
-    <div class="col-md-4" ng-repeat="project in projects | filter:(!!{type:currentType} || undefined) && {type:currentType}">
-      <div class="thumbnail">
-		<a href="{{project.image}}" data-toggle="lightbox" data-title="{{project.caption}}" data-footer="{{project.text}}">
-        <img src="{{project.image}}" alt="{{project.caption}}" style="width:100%">
-		</a>
-        <div class="caption"><p>{{project.caption}}<p>
+
+<section class="startup-section">
+  <div class="startup-intro">
+    <span class="project-group-type">Innovation</span>
+    <h2>Startup work</h2>
+  </div>
+  <div class="startup-grid">
+    <article class="startup-card">
+      <div class="startup-visual startup-visual--one">
+        <span>Mockup</span>
+      </div>
+      <div class="startup-copy">
+        <h3>SparkPlus</h3>
+        <p>Creative-training platform concept exploring how AI can support ideation, collaboration, and learning.</p>
+      </div>
+    </article>
+
+    <article class="startup-card">
+      <div class="startup-visual startup-visual--two">
+        <span>Mockup</span>
+      </div>
+      <div class="startup-copy">
+        <h3>Uselessland</h3>
+        <p>Experience-driven digital concept focused on making creativity more accessible through playful, human-centered design.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+  <div class="portfolio-groups">
+    <div class="project-group" ng-repeat="group in projectGroups | filter: currentType ? {type: currentType} : ''">
+      <div class="project-group-header">
+        <span class="project-group-type">{{group.type}}</span>
+        <h3>{{group.name}}</h3>
+      </div>
+      <div class="project-group-grid">
+        <div class="project-image" ng-repeat="project in group.items">
+          <a href="{{project.image}}" data-toggle="lightbox" data-title="{{project.caption}}" data-footer="{{project.text}}">
+            <img src="{{project.image}}" alt="{{project.caption}}">
+          </a>
+          <div class="project-image-caption">
+            <strong>{{project.caption}}</strong>
+            <span>{{project.text}}</span>
+          </div>
         </div>
       </div>
     </div>
-
   </div>
 
+  <section class="foundation-band">
+    <div class="foundation-band-copy">
+      <p class="kicker">Practice</p>
+      <h2>Designing ideas that are useful, human, and built to last.</h2>
+    </div>
+    <p>
+      My work brings together design thinking, education, and innovation to create thoughtful experiences,
+      strategic systems, and meaningful outcomes for people and organizations.
+    </p>
+  </section>
 
 <br /><br /><br />
-<br /><br /><br /><br />
-<p><a href="https://www.facebook.com/uselessland.social/" target="_blank"><i class="fa fa-facebook-square" style="font-size:24px;color:#999"></i></a> 
-<a href="https://www.instagram.com/uselessland/" target="_blank"><i class="fa fa-instagram" style="font-size:24px;color:#999"></i></a> 
-<a href="https://www.uselessland.com" target="_blank"><i class="fa fa-circle" style="font-size:24px;color:#999"></i></a><br><br><br></p>
 </div>
 
 
 </div>
+
+<footer class="site-footer">
+  <a class="site-footer-brand" href="/webpage/">CHAYANON</a>
+  <div class="site-footer-links">
+    <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
+    <a href="/webpage/about">About</a>
+  </div>
+</footer>
+
 </body>
 </html>

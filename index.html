@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="no">
 <head>
-  <title>PIAO SOWANNA</title>
+  <title>CHAYANON SOWANNA</title>
   <meta charset="utf-8">
   <meta name="keywords" content="Designer, Entrepreneur, Edtech, Interiørarkitekt, Interiørarkitekt Oslo, Interiørarkitekt Norge, Interior Architect Oslo, Interior Architect Norway, Exhibition design, Museum design">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,77 +17,90 @@
 <body ng-app="anomalist">
 
 <div top-menu></div>
-<div ng-controller="FrontPageCarousel">
-  <div class="carSwipe" carousel></div>
-</div>
 
-<div class="container text-center">
+<div class="site-shell" ng-controller="FrontPageCarousel">
+  <header class="hero-section">
+    <div class="hero-copy">
+      <span class="eyebrow">Design · Education · Innovation</span>
+      <h1>Multidisciplinary professional building ideas people can use.</h1>
+      <p>
+        I’m Chayanon Sowanna, a designer, entrepreneur, and creative strategist based in Oslo and Bangkok,
+        working across interior design, education, technology, and startup innovation.
+      </p>
+      <div class="hero-actions">
+        <a class="primary-btn" href="/webpage/about">View profile</a>
+        <a class="secondary-btn" href="/webpage/design">Portfolio</a>
+      </div>
+      <ul class="hero-meta">
+        <li>Design strategy</li>
+        <li>Creative facilitation</li>
+        <li>Tech & innovation</li>
+      </ul>
+    </div>
 
-<div id="front_page_info">
-  <br>
+    <div class="hero-visual">
+      <div class="carSwipe" carousel></div>
+      <div class="floating-note">
+        <span class="note-label">Profile</span>
+        <strong>Interdisciplinary designer</strong>
+        <small>Design, innovation, and human-centered strategy</small>
+      </div>
+    </div>
+  </header>
 
-<!-- <div class="row">
-  <div class="col-sm-4">
-    <div class="thumbnail">
-      <a href="category/bolig/"><img src="img/resSample.jpg" alt="Hjem" style="width:100%">
-       <div class="caption"><p><strong>Residential</strong></p></a>
-      <p>Vi designer interiør til private hjem i Norge.</p></div>
-    </div>
-  </div>
-  <div class="col-sm-4">
-    <div class="thumbnail">
-      <a href="museum/"><img src="img/eduSample.jpg" alt="Hjem" style="width:100%">
-      <p><strong>Educational</strong></p></a>
-      <p>We design museums and public spaces. Please see our previous projects and contact us if you are interested in our services.</p>
-    </div>
-  </div>
-  <div class="col-sm-4">
-    <div class="thumbnail">
-      <a href="category/hospitality/"><img src="img/hosSample.jpg" style="width:100%">
-      <p><strong>Hospitality</strong></p></a>
-      <p>We design interiors for hotels and other hospitality buildings.</p>
-    </div>
-  </div>
-</div>
-<div class="row">
-  <div class="col-sm-4">
-    <div class="thumbnail">
-      <a href="category/shops/"><img src="img/comSample.jpg" alt="Hjem" style="width:100%">
-      <p><strong>Commercial</strong></p></a>
-      <p>We design shops and other commercial buildings.</p>
-    </div>
-  </div>
-  <div class="col-sm-4">
-    <div class="thumbnail">
-      <a href="category/shops/"><img src="img/comSample.jpg" alt="Hjem" style="width:100%">
-      <p><strong>Industrial</strong></p></a>
-      <p>We design industrial buildings.</p>
-    </div>
-  </div> 
-</div>
- -->
-<p>ONGOING EVENT</p>
-<h1><b>CREATIVE THINKING CLINIC</b></h1>
-<p><a href="https://www.ticketmelon.com/uselessland/cw-june25" target="_blank" style="color: white; background-color:black;">JOIN</a></p>
-<br /><br /><br /><br />
-<br /><br /><br />
-<p><a href="https://www.facebook.com/uselessland.social/" target="_blank"><i class="fa fa-facebook-square" style="font-size:24px;color:#999"></i></a> 
-<a href="https://www.instagram.com/uselessland/" target="_blank"><i class="fa fa-instagram" style="font-size:24px;color:#999"></i></a> 
-<a href="https://www.uselessland.com" target="_blank"><i class="fa fa-circle" style="font-size:24px;color:#999"></i></a><br><br><br></p>
+  <main class="content-wrap">
+    <section class="section-header">
+      <p class="kicker">Professional focus</p>
+      <h2>I combine creativity, systems thinking, and user-centered problem solving.</h2>
+    </section>
+
+    <section class="discipline-grid">
+      <article class="discipline-card">
+        <span>01</span>
+        <h3>Design</h3>
+        <p>Interior design, spatial storytelling, and experience-led concepts that connect emotion with function.</p>
+      </article>
+      <article class="discipline-card">
+        <span>02</span>
+        <h3>Education</h3>
+        <p>Learning experiences and creative facilitation that help people understand, explore, and apply ideas.</p>
+      </article>
+      <article class="discipline-card">
+        <span>03</span>
+        <h3>Tech</h3>
+        <p>Startup thinking, product strategy, and technology-driven initiatives designed for real-world impact.</p>
+      </article>
+    </section>
+
+    <section class="foundation-band">
+      <div class="foundation-band-copy">
+        <p class="kicker">Practice</p>
+        <h2>Designing ideas that are useful, human, and built to last.</h2>
+      </div>
+      <p>
+        My work brings together design thinking, education, and innovation to create thoughtful experiences,
+        strategic systems, and meaningful outcomes for people and organizations.
+      </p>
+    </section>
+
+    <footer class="site-footer">
+      <a class="site-footer-brand" href="/webpage/">CHAYANON</a>
+      <div class="site-footer-links">
+        <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
+        <a href="/webpage/about">About</a>
+      </div>
+    </footer>
+  </main>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.touchswipe/1.6.15/jquery.touchSwipe.min.js"></script>
 <script>
 $(".carSwipe").swipe({
-
   swipe: function(event, direction, distance, duration, fingerCount, fingerData) {
-
     if (direction == 'left') $(this).carousel('next');
     if (direction == 'right') $(this).carousel('prev');
-
   },
-  allowPageScroll:"vertical"
-
+  allowPageScroll: "vertical"
 });
 </script>
 

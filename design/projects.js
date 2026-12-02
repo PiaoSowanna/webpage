@@ -8,6 +8,27 @@ var projects = angular.module('projects', []);
 projects.controller('pro', function($scope){
   $scope.currentType = undefined;
   $scope.types = ['Commercial','Educational','Hospitality','Residential'];
+
+  function groupProjects(items) {
+    var groups = {};
+
+    items.forEach(function(project) {
+      if (!groups[project.caption]) {
+        groups[project.caption] = {
+          name: project.caption,
+          type: project.type,
+          items: []
+        };
+      }
+
+      groups[project.caption].items.push(project);
+    });
+
+    return Object.keys(groups).map(function(key) {
+      return groups[key];
+    });
+  }
+
   $scope.projects = [
     {
       image: 'img/commercial/img06b.png',
@@ -352,6 +373,8 @@ projects.controller('pro', function($scope){
 	    text: ''
     }                                            
   ];
+
+  $scope.projectGroups = groupProjects($scope.projects);
 });
 
 angular.element(function() {
