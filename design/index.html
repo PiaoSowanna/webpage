@@ -29,43 +29,56 @@
 
 <h1>DESIGN</h1>
 <br />
-<!--<p>We do architectural design for a wide range of buildings, including 
-<a href="/category/bolig/">private homes</a> (interior), 
-<a href="/museum/">museums and public spaces</a> (exterior and interior), and 
-<a href="/category/shops">shops and restaurants</a> (interior).
-Additionally, we do <a href="/category/products">product and furtniture design</a>.
-<br>Below is an overview of a subset of our past projects.</p>-->
-<p><span class="catLink" ng-click="currentType = undefined">All</span>&nbsp;|&nbsp;
-<span ng-repeat="myType in types"><span class="catLink" ng-click="$parent.currentType = myType">{{myType}}</span>&nbsp;|&nbsp;</span></p>
-<br />
 
-<section class="startup-section">
-  <div class="startup-intro">
-    <span class="project-group-type">Innovation</span>
-    <h2>Startup work</h2>
+<section class="portfolio-section portfolio-digital">
+  <div class="portfolio-section-header portfolio-section-header--digital">
+    <span class="portfolio-section-number">01</span>
+    <div>
+      <p class="portfolio-section-label">Digital work</p>
+      <h2>Digital Environment</h2>
+      <p class="portfolio-section-summary">Creative platforms, digital experiences, and technology-led concepts.</p>
+    </div>
   </div>
-  <div class="startup-grid">
-    <article class="startup-card">
-      <div class="startup-visual startup-visual--one">
-        <span>Mockup</span>
-      </div>
-      <div class="startup-copy">
-        <h3>SparkPlus</h3>
-        <p>Creative-training platform concept exploring how AI can support ideation, collaboration, and learning.</p>
-      </div>
-    </article>
 
-    <article class="startup-card">
-      <div class="startup-visual startup-visual--two">
-        <span>Mockup</span>
-      </div>
-      <div class="startup-copy">
-        <h3>Uselessland</h3>
-        <p>Experience-driven digital concept focused on making creativity more accessible through playful, human-centered design.</p>
-      </div>
-    </article>
-  </div>
+  <section class="startup-section">
+    <div class="startup-grid">
+      <article class="startup-card">
+        <div class="startup-visual startup-visual--one"><span>AI · Startup</span></div>
+        <div class="startup-copy">
+          <h3>SparkPlus</h3>
+          <p>Creative-training platform concept exploring how AI can support ideation, collaboration, and learning.</p>
+        </div>
+      </article>
+
+      <article class="startup-card">
+        <div class="startup-visual startup-visual--two"><span>Startup · Experience</span></div>
+        <div class="startup-copy">
+          <h3>Uselessland</h3>
+          <p>Experience-driven digital concept focused on making creativity more accessible through playful, human-centered design.</p>
+        </div>
+      </article>
+    </div>
+  </section>
 </section>
+
+<section class="portfolio-section portfolio-physical">
+  <div class="portfolio-section-header portfolio-section-header--physical">
+    <span class="portfolio-section-number">02</span>
+    <div>
+      <p class="portfolio-section-label">Spatial work</p>
+      <h2>Physical Environment</h2>
+      <p class="portfolio-section-summary">Interiors, exhibitions, learning spaces, and built environments.</p>
+    </div>
+  </div>
+
+  <div class="portfolio-toolbar">
+    <div class="portfolio-filter-group">
+      <span class="portfolio-filter-label">Category</span>
+      <button type="button" class="portfolio-filter" ng-class="{'active': currentType === undefined}" ng-click="currentType = undefined">All</button>
+      <button type="button" class="portfolio-filter" ng-repeat="myType in types" ng-class="{'active': currentType === myType}" ng-click="$parent.currentType = myType">{{myType}}</button>
+      <span class="portfolio-result-count"><strong>{{(projectGroups | filter: currentType ? {type: currentType} : '').length}}</strong> projects</span>
+    </div>
+  </div>
 
   <div class="portfolio-groups">
     <div class="project-group" ng-repeat="group in projectGroups | filter: currentType ? {type: currentType} : ''">
@@ -86,6 +99,7 @@ Additionally, we do <a href="/category/products">product and furtniture design</
       </div>
     </div>
   </div>
+</section>
 
   <section class="foundation-band">
     <div class="foundation-band-copy">
