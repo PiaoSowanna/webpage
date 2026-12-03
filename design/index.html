@@ -1,119 +1,131 @@
 <!DOCTYPE html>
 <html lang="no">
+
 <head>
-  <title>CHAYANON - DESIGN</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>CHAYANON - DESIGN</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
-  <script src="/webpage/script.js"></script>
-  <link rel="stylesheet" type="text/css" href="/webpage/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
+    <script src="/webpage/script.js"></script>
+    <link rel="stylesheet" type="text/css" href="/webpage/style.css">
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.js"></script>
-  <script src="projects.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.js"></script>
+    <script src="projects.js"></script>
 
 </head>
+
 <body>
-<div ng-app="anomalist">
-<div top-menu active="DESIGN"></div>
-</div>
-
-<div id="app2" ng-controller="pro">
-<div class="container text-center">
-  <br /><br /><br />
-
-<h1>DESIGN</h1>
-<br />
-
-<section class="portfolio-section portfolio-digital">
-  <div class="portfolio-section-header portfolio-section-header--digital">
-    <span class="portfolio-section-number">01</span>
-    <div>
-      <p class="portfolio-section-label">Digital work</p>
-      <h2>Digital Environment</h2>
-      <p class="portfolio-section-summary">Creative platforms, digital experiences, and technology-led concepts.</p>
+    <div ng-app="anomalist">
+        <div top-menu active="DESIGN"></div>
     </div>
-  </div>
 
-  <section class="startup-section">
-    <div class="startup-grid">
-      <article class="startup-card">
-        <div class="startup-visual startup-visual--one"><span>AI · Startup</span></div>
-        <div class="startup-copy">
-          <h3>SparkPlus</h3>
-          <p>Creative-training platform concept exploring how AI can support ideation, collaboration, and learning.</p>
+    <div id="app2" ng-controller="pro">
+        <div class="container text-center">
+            <br /><br /><br />
+
+            <h1>DESIGN</h1>
+            <br />
+
+            <section class="portfolio-section portfolio-digital">
+                <div class="portfolio-section-header portfolio-section-header--digital">
+                    <span class="portfolio-section-number">01</span>
+                    <div>
+                        <p class="portfolio-section-label">Digital work</p>
+                        <h2>Digital Environment</h2>
+                        <p class="portfolio-section-summary">Creative platforms, digital experiences, and technology-led concepts.
+                        </p>
+                    </div>
+                </div>
+
+                <section class="startup-section">
+                    <div class="startup-grid">
+                        <article class="startup-card">
+                            <div class="startup-visual startup-visual--one"><span>AI · Startup</span></div>
+                            <div class="startup-copy">
+                                <h3>SparkPlus</h3>
+                                <p>Creative-training platform concept exploring how AI can support ideation, collaboration, and
+                                    learning.</p>
+                            </div>
+                        </article>
+
+                        <article class="startup-card">
+                            <div class="startup-visual startup-visual--two"><span>Startup · Experience</span></div>
+                            <div class="startup-copy">
+                                <h3>Uselessland</h3>
+                                <p>Experience-driven digital concept focused on making creativity more accessible through
+                                    playful, human-centered design.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </section>
+
+            <section class="portfolio-section portfolio-physical">
+                <div class="portfolio-section-header portfolio-section-header--physical">
+                    <span class="portfolio-section-number">02</span>
+                    <div>
+                        <p class="portfolio-section-label">Spatial work</p>
+                        <h2>Physical Environment</h2>
+                        <p class="portfolio-section-summary">Interiors, exhibitions, learning spaces, and built environments.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-toolbar">
+                    <div class="portfolio-filter-group">
+                        <span class="portfolio-filter-label">Category</span>
+                        <button type="button" class="portfolio-filter" ng-class="{'active': currentType === undefined}"
+                            ng-click="currentType = undefined">All</button>
+                        <button type="button" class="portfolio-filter" ng-repeat="myType in types"
+                            ng-class="{'active': currentType === myType}" ng-click="$parent.currentType = myType">{{myType}}
+                        </button>
+                        <span class="portfolio-result-count"><strong>{{(projectGroups | filter: currentType ? {type: currentType} : '').length}}</strong>
+                            projects</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-groups">
+                    <div class="project-group" ng-repeat="group in projectGroups | filter: currentType ? {type: currentType} : ''">
+                        <div class="project-group-header">
+                            <span class="project-group-type">{{group.type}}</span>
+                            <h3>{{group.name}}</h3>
+                        </div>
+                        <div class="project-group-grid">
+                            <div class="project-image" ng-repeat="project in group.items">
+                                <a href="{{project.image}}" data-toggle="lightbox" data-title="{{project.caption}}"
+                                    data-footer="{{project.text}}">
+                                    <img src="{{project.image}}" alt="{{project.caption}}">
+                                </a>
+                                <div class="project-image-caption">
+                                    <strong>{{project.caption}}</strong>
+                                    <span>{{project.text}}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <br /><br /><br />
         </div>
-      </article>
 
-      <article class="startup-card">
-        <div class="startup-visual startup-visual--two"><span>Startup · Experience</span></div>
-        <div class="startup-copy">
-          <h3>Uselessland</h3>
-          <p>Experience-driven digital concept focused on making creativity more accessible through playful, human-centered design.</p>
+
+    </div>
+
+    <footer class="site-footer">
+        <a class="site-footer-brand" href="/webpage/">CHAYANON</a>
+        <div class="site-footer-links">
+            <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
+            <a href="/webpage/about">About</a>
         </div>
-      </article>
-    </div>
-  </section>
-</section>
-
-<section class="portfolio-section portfolio-physical">
-  <div class="portfolio-section-header portfolio-section-header--physical">
-    <span class="portfolio-section-number">02</span>
-    <div>
-      <p class="portfolio-section-label">Spatial work</p>
-      <h2>Physical Environment</h2>
-      <p class="portfolio-section-summary">Interiors, exhibitions, learning spaces, and built environments.</p>
-    </div>
-  </div>
-
-  <div class="portfolio-toolbar">
-    <div class="portfolio-filter-group">
-      <span class="portfolio-filter-label">Category</span>
-      <button type="button" class="portfolio-filter" ng-class="{'active': currentType === undefined}" ng-click="currentType = undefined">All</button>
-      <button type="button" class="portfolio-filter" ng-repeat="myType in types" ng-class="{'active': currentType === myType}" ng-click="$parent.currentType = myType">{{myType}}</button>
-      <span class="portfolio-result-count"><strong>{{(projectGroups | filter: currentType ? {type: currentType} : '').length}}</strong> projects</span>
-    </div>
-  </div>
-
-  <div class="portfolio-groups">
-    <div class="project-group" ng-repeat="group in projectGroups | filter: currentType ? {type: currentType} : ''">
-      <div class="project-group-header">
-        <span class="project-group-type">{{group.type}}</span>
-        <h3>{{group.name}}</h3>
-      </div>
-      <div class="project-group-grid">
-        <div class="project-image" ng-repeat="project in group.items">
-          <a href="{{project.image}}" data-toggle="lightbox" data-title="{{project.caption}}" data-footer="{{project.text}}">
-            <img src="{{project.image}}" alt="{{project.caption}}">
-          </a>
-          <div class="project-image-caption">
-            <strong>{{project.caption}}</strong>
-            <span>{{project.text}}</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<br /><br /><br />
-</div>
-
-
-</div>
-
-<footer class="site-footer">
-  <a class="site-footer-brand" href="/webpage/">CHAYANON</a>
-  <div class="site-footer-links">
-    <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
-    <a href="/webpage/about">About</a>
-  </div>
-</footer>
+    </footer>
 
 </body>
+
 </html>
