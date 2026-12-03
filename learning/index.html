@@ -20,9 +20,9 @@
   <section class="learning-hero">
     <div>
       <p class="kicker">Workshops · Facilitation · Events</p>
-      <h1>Learning experiences that turn ideas into action.</h1>
+      <h1>Workshops where people make things and learn to think differently.</h1>
     </div>
-    <p>I design and facilitate workshops, learning experiences, and events that bring people together, encourage creative thinking, and transform complex challenges into shared understanding.</p>
+    <p>I run workshops, competitions, and events for children, teams, and communities through Uselessland. These programmes are where I test the creative-thinking methods I now bring to design.</p>
   </section>
 
   <section class="learning-grid" aria-label="Learning portfolio">
@@ -30,8 +30,8 @@
       <span class="learning-card-number">01</span>
       <div>
         <p class="learning-card-label">Workshops</p>
-        <h2>Co-created learning journeys</h2>
-        <p>Workshops for teams, students, and communities, designed around participation, collaboration, and practical outcomes.</p>
+        <h2>Hands-on workshops</h2>
+        <p>For children, teams, and communities. Participants leave with a prototype and a new way to approach a problem.</p>
       </div>
     </article>
 
@@ -39,19 +39,19 @@
       <span class="learning-card-number">02</span>
       <div>
         <p class="learning-card-label">Events</p>
-        <h2>Gatherings that create momentum</h2>
-        <p>Designed and organised events that connect people, stimulate dialogue, and build capability across organisations and innovation ecosystems.</p>
+        <h2>Events and competitions</h2>
+        <p>Open challenges that get people making. Partners include the National Science Museum, Bangkok Design Week, TCDC and B2S Club.</p>
       </div>
     </article>
   </section>
 
   <section class="learning-method">
     <p class="kicker">My approach</p>
-    <h2>Co-design, facilitation, and meaningful participation.</h2>
+    <h2>Understand. Make. Share.</h2>
     <div class="learning-method-grid">
-      <div><span>01</span><h3>Understand</h3><p>Engage stakeholders and uncover needs, motivations, and possibilities.</p></div>
-      <div><span>02</span><h3>Co-create</h3><p>Build ideas collaboratively through creative thinking and design thinking.</p></div>
-      <div><span>03</span><h3>Activate</h3><p>Turn shared insight into learning, action, and sustained capability.</p></div>
+      <div><span>01</span><h3>Understand</h3><p>Learn what the group needs.</p></div>
+      <div><span>02</span><h3>Make</h3><p>Prototype ideas with simple materials.</p></div>
+      <div><span>03</span><h3>Share</h3><p>Present, test, and take ideas further.</p></div>
     </div>
   </section>
 
@@ -59,9 +59,9 @@
     <div class="learning-portfolio-heading">
       <div>
         <p class="kicker">Portfolio</p>
-        <h2>Workshops and learning activities</h2>
+        <h2>Selected programmes</h2>
       </div>
-      <p>Selected programmes designed and organised through Uselessland.</p>
+      <p>Designed and run through Uselessland, 2022 to present.</p>
     </div>
 
     <div class="learning-project-toolbar">
@@ -72,7 +72,7 @@
         <button class="learning-filter" type="button" data-category="event">Events</button>
         <button class="learning-filter" type="button" data-category="competition">Competitions</button>
         <button class="learning-filter" type="button" data-category="exhibition">Exhibitions</button>
-        <button class="learning-filter" type="button" data-category="kit">Creative Kits</button>
+        <button class="learning-filter" type="button" data-category="kit">Self-guided kits</button>
       </div>
 
       <div class="learning-filter-group learning-year-filter" aria-label="Filter projects by year">
@@ -535,7 +535,7 @@
 </main>
 
 <footer class="site-footer">
-  <a class="site-footer-brand" href="/webpage/">CHAYANON</a>
+  <a class="site-footer-brand" href="/webpage/">CHAYANON SOWANNA</a>
   <span class="site-footer-copyright">&copy; 2027 Chayanon Sowanna</span>
   <div class="site-footer-links">
     <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
@@ -547,6 +547,75 @@
 $(document).ready(function() {
   var activeCategory = 'all';
   var activeYear = 'all';
+
+  $('.learning-project-card').find('dl div').has('dt').filter(function() {
+    return $(this).find('dt').text().trim() === 'Organisation';
+  }).remove();
+
+  $('.learning-project-card').each(function() {
+    var card = $(this);
+    var title = card.find('h3').text().trim();
+
+    if (title === 'How to Create New Ideas and Communicate Ideas') {
+      card.remove();
+    }
+
+    if (/^Chindogu/.test(title) && title !== 'Chindogu: Strange Tools') {
+      card.remove();
+    }
+
+    if (title === 'Design Your Own Garden') {
+      card.find('dl div').has('dt').filter(function() {
+        var label = $(this).find('dt').text().trim();
+        return label === 'Venue' || label === 'Fee' || label === 'Focus';
+      }).remove();
+    }
+
+    if (title === 'Chindogu: Strange Tools') {
+      card.find('h3').text('Chindogu: Strange Tools');
+      card.find('.learning-project-copy > p:not(.learning-project-meta)').first()
+        .text('Participants design, make and present unusual tools for everyday problems. Run on-site, online, for children, and as a self-guided kit.');
+    }
+
+    if (title === 'How to Create New Ideas') {
+      card.find('.learning-project-copy > p:not(.learning-project-meta)').first()
+        .text('Learn techniques for generating new ideas and communicate ideas clearly.');
+    }
+  });
+
+  var featuredCopy = {
+    'STRANGE TOOLS GOING ASEAN': {
+      meta: 'Competition · Southeast Asia · Mar–May 2023',
+      description: 'An international DIY invention competition with the National Science Museum, Thailand.'
+    },
+    "Bangkok's Strange Tools": {
+      meta: 'Competition and exhibition · Nov 2022 – Feb 2023',
+      description: 'Tools for urban problems, exhibited at Bangkok Design Week 2023.'
+    },
+    'Little Inventor Workshop': {
+      meta: 'Recurring workshop · Grades 1–6 · 2 hrs 30 min',
+      description: 'Children take things apart, then design, make and share inventions.'
+    },
+    'Watercraft: Build a Water Vehicle with SCAMPER': {
+      meta: 'Workshop · TCDC Ubon Ratchathani · Sep 2026',
+      description: 'Participants build a water-vehicle prototype using SCAMPER.'
+    }
+  };
+
+  var featuredTitles = Object.keys(featuredCopy);
+
+  var grid = $('.learning-project-grid');
+  featuredTitles.forEach(function(title) {
+    var card = grid.find('.learning-project-card').filter(function() {
+      return $(this).find('h3').text().trim() === title;
+    }).first();
+    if (card.length) {
+      card.find('.learning-project-meta').text(featuredCopy[title].meta);
+      card.find('.learning-project-copy > p:not(.learning-project-meta)').first()
+        .text(featuredCopy[title].description);
+      card.detach().prependTo(grid);
+    }
+  });
 
   $('.learning-filter').removeClass('active');
   $('.learning-filter[data-category="all"]').addClass('active');
@@ -582,6 +651,14 @@ $(document).ready(function() {
     filterLearningProjects();
   });
 });
+(function () {
+  var user = "chayanon.sowanna";
+  var domain = "gmail" + "." + "com";
+  var links = document.querySelectorAll(".email-link");
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = "mailto:" + user + "@" + domain;
+  }
+})();
 </script>
 
 </body>

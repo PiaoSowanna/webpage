@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="no">
 <head>
-  <title>CHAYANON SOWANNA</title>
+  <title>Chayanon Sowanna | Interior, furniture and exhibition design, Oslo</title>
   <meta charset="utf-8">
-  <meta name="keywords" content="Learning spaces, placemaking, spatial storytelling, exhibition design, built environment, hybrid environment, co-design, stakeholder engagement, design thinking, creative thinking, workshop facilitation, learning experience, capability building, pedagogical design, innovation ecosystems, Designer, Entrepreneur, Edtech, Interior Architect Oslo, Museum design">
+  <meta name="description" content="Interior architect in Oslo. Interior, furniture and exhibition design that starts by testing ideas with the people who will use the space.">
+  <meta name="keywords" content="interior architect Oslo, exhibition design, museum design, furniture design, learning spaces, spatial storytelling, co-design, workshop facilitation">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -21,70 +22,74 @@
 <div class="site-shell" ng-controller="FrontPageCarousel">
   <header class="hero-section">
     <div class="hero-copy">
-      <span class="eyebrow">The intersection of physical space + digital/human experience</span>
-      <h1>Designing functional environments that inspire.</h1>
+      <span class="eyebrow">Interior architect · Oslo</span>
+      <h1>Interior and exhibition design that starts by testing ideas with the people who will use the space.</h1>
       <p>
-        For 16 years, I’ve designed physical and digital environments that help people do things better,
-        navigate complexity more easily, and create meaningful experiences of their own.
+        Interiors, furniture, and exhibitions. Returning to design after several years in creative thinking and learning.
       </p>
       <div class="hero-actions">
-        <a class="primary-btn" href="/webpage/about">View profile</a>
-        <a class="secondary-btn" href="/webpage/design">Portfolio</a>
+        <a class="primary-btn" href="/webpage/design">See the work</a>
+        <a class="secondary-btn email-link" href="#">Get in touch</a>
       </div>
       <ul class="hero-meta">
-        <li>Interior architecture</li>
+        <li>Interiors</li>
         <li>Furniture</li>
-        <li>Museum exhibition</li>
-        <li>Workshop</li>
+        <li>Exhibitions</li>
       </ul>
     </div>
 
     <div class="hero-visual">
       <div class="carSwipe" carousel></div>
-      <div class="floating-note">
-        <span class="note-label">Profile</span>
-        <strong>Interdisciplinary designer</strong>
-        <small>Design, innovation, and human-centered strategy</small>
-      </div>
     </div>
   </header>
 
   <main class="content-wrap">
     <section class="section-header">
-      <p class="kicker">FOCUS & SERVICE</p>
-      <h2>I combine creativity and problem solving to create enjoyable environments.</h2>
+      <p class="kicker">DESIGN</p>
+      <h2>What I design</h2>
     </section>
 
     <section class="services-grid" aria-label="Professional services">
       <article>
         <span>01</span>
-        <h3>Interior architecture & furniture</h3>
-        <p>Human-centered spatial concepts for buildings, interiors, furniture, and the built environment.</p>
+        <h3>Interiors</h3>
+        <p>Spaces shaped by how people use them.</p>
       </article>
       <article>
         <span>02</span>
-        <h3>Museum exhibition</h3>
-        <p>Physical storytelling and spatial experiences that help people navigate ideas and environments.</p>
+        <h3>Furniture</h3>
+        <p>Pieces designed to fit a space and its users.</p>
       </article>
       <article>
         <span>03</span>
-        <h3>Workshop</h3>
-        <p>Ideation workshops, learning activities, and facilitation designed around participation and practical outcomes.</p>
+        <h3>Exhibitions</h3>
+        <p>Spatial storytelling for museums and public venues.</p>
       </article>
     </section>
 
     <section class="foundation-band">
       <div class="foundation-band-copy">
-        <p class="kicker">PRACTICE</p>
-        <h2>Listen, explore, prototype, refine, deliver.</h2>
+        <p class="kicker">APPROACH</p>
+        <h2>Listen. Test. Refine. Deliver.</h2>
       </div>
       <p>
-        I listen, understand your goals, and explore the WHY behind your project. Combining creative thinking with knowledge of ergonomics, sensory design, materials, and construction, I develop and test ideas through prototyping, refining them into functional, thoughtful designs that inspire and satisfy.
+        Before a design is fixed, I run short workshops and prototypes with the people who will use it. What I learn shapes the brief, and the design follows.
       </p>
     </section>
 
+    <section class="contact-band">
+      <div>
+        <p class="kicker">CONTACT</p>
+        <h2>Open to projects and collaborations.</h2>
+      </div>
+      <div class="hero-actions">
+        <a class="primary-btn email-link" href="#">Email</a>
+        <a class="secondary-btn" href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
     <footer class="site-footer">
-      <a class="site-footer-brand" href="/webpage/">CHAYANON</a>
+      <a class="site-footer-brand" href="/webpage/">CHAYANON SOWANNA</a>
       <span class="site-footer-copyright">&copy; 2027 Chayanon Sowanna</span>
       <div class="site-footer-links">
         <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
@@ -103,6 +108,16 @@ $(".carSwipe").swipe({
   },
   allowPageScroll: "vertical"
 });
+</script>
+<script>
+(function () {
+  var user = "chayanon.sowanna";
+  var domain = "gmail" + "." + "com";
+  var links = document.querySelectorAll(".email-link");
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = "mailto:" + user + "@" + domain;
+  }
+})();
 </script>
 
 </body>

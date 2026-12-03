@@ -109,3 +109,21 @@ app.controller('BoligCarousel', function($scope){
     }	
   ];
 });
+
+(function () {
+  var user = "chayanon.sowanna";
+  var domain = "gmail" + "." + "com";
+
+  function setEmailLinks() {
+    var links = document.querySelectorAll(".email-link");
+    for (var i = 0; i < links.length; i++) {
+      links[i].href = "mailto:" + user + "@" + domain;
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setEmailLinks);
+  } else {
+    setEmailLinks();
+  }
+})();
