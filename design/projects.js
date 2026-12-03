@@ -7,7 +7,7 @@ var projects = angular.module('projects', []);
 
 projects.controller('pro', function($scope){
   $scope.currentType = undefined;
-  $scope.types = ['Commercial','Educational','Hospitality','Residential'];
+  $scope.types = ['Commercial','Educational','Hospitality','Residential','Furniture'];
 
   function groupProjects(items) {
     var groups = {};
@@ -371,7 +371,7 @@ projects.controller('pro', function($scope){
       caption: 'R.04',
       type: 'Residential',
 	    text: ''
-    }                                            
+    }
   ];
 
   $scope.projectGroups = groupProjects($scope.projects);
