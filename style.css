@@ -747,6 +747,15 @@ p {
   opacity: 1;
 }
 
+.site-footer-copyright {
+  color: var(--text);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 700;
+  text-align: center;
+}
+
 #carousel-generic {
   background: #e8e5de;
 }
