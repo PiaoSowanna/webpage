@@ -850,7 +850,7 @@ p {
 }
 
 .profile-panel a,
-.about-page a {
+.about-page a:not(.primary-btn):not(.secondary-btn) {
   color: var(--text);
   text-decoration: underline;
   text-decoration-color: rgba(17, 17, 17, 0.45);
@@ -858,7 +858,7 @@ p {
 }
 
 .profile-panel a:hover,
-.about-page a:hover {
+.about-page a:not(.primary-btn):not(.secondary-btn):hover {
   color: var(--muted);
 }
 
