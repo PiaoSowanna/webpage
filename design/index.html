@@ -2,7 +2,7 @@
 <html lang="no">
 
 <head>
-    <title>CHAYANON - DESIGN</title>
+    <title>CHAYANON - SPATIAL</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
@@ -12,70 +12,28 @@
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
     <script src="/webpage/script.js"></script>
-    <link rel="stylesheet" type="text/css" href="/webpage/style.css">
+    <link rel="stylesheet" type="text/css" href="/webpage/style.css?v=20261215-golden-brown-hover">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.js"></script>
-    <script src="projects.js"></script>
+    <script src="projects.js?v=20261215-finnskogen-competition"></script>
 
 </head>
 
 <body>
     <div ng-app="anomalist">
-        <div top-menu active="DESIGN"></div>
+        <div top-menu active="SPATIAL"></div>
     </div>
 
     <div id="app2" ng-controller="pro">
         <div class="container text-center">
             <br /><br /><br />
 
-            <h1>DESIGN</h1>
-            <p>Interiors, furniture, exhibitions, and digital work.</p>
+            <h1>SPATIAL</h1>
+            <p>Spatial design encompassing interiors, furniture, and exhibitions.</p>
             <br />
 
-            <section class="portfolio-section portfolio-digital">
-                <div class="portfolio-section-header portfolio-section-header--digital">
-                    <span class="portfolio-section-number">01</span>
-                    <div>
-                        <p class="portfolio-section-label">Digital work</p>
-                        <h2>Digital Environment</h2>
-                        <p class="portfolio-section-summary">Platforms that make creative thinking easier to start.
-                        </p>
-                    </div>
-                </div>
-
-                <section class="startup-section">
-                    <div class="startup-grid">
-                        <article class="startup-card">
-                            <div class="startup-visual startup-visual--one"><span>AI · Startup</span></div>
-                            <div class="startup-copy">
-                                <h3>SparkPlus</h3>
-                                <p>Creativity assessment for people and teams, connecting creative thinkers with opportunities.</p>
-                            </div>
-                        </article>
-
-                        <article class="startup-card">
-                            <div class="startup-visual startup-visual--two"><span>Community · Startup</span></div>
-                            <div class="startup-copy">
-                                <h3>Uselessland</h3>
-                                <p>A DIY invention community for anyone who wants to make and share ideas.</p>
-                            </div>
-                        </article>
-                    </div>
-                </section>
-            </section>
-
             <section class="portfolio-section portfolio-physical">
-                <div class="portfolio-section-header portfolio-section-header--physical">
-                    <span class="portfolio-section-number">02</span>
-                    <div>
-                        <p class="portfolio-section-label">Spatial work</p>
-                        <h2>Physical Environment</h2>
-                        <p class="portfolio-section-summary">Interiors, furniture, exhibitions, and learning spaces.
-                        </p>
-                    </div>
-                </div>
-
                 <div class="portfolio-toolbar">
                     <div class="portfolio-filter-group">
                         <span class="portfolio-filter-label">Category</span>
@@ -84,8 +42,45 @@
                         <button type="button" class="portfolio-filter" ng-repeat="myType in types"
                             ng-class="{'active': currentType === myType}" ng-click="$parent.currentType = myType">{{myType}}
                         </button>
-                        <span class="portfolio-result-count"><strong>{{(projectGroups | filter: currentType ? {type: currentType} : '').length}}</strong>
-                            projects</span>
+                    </div>
+                    <div class="portfolio-year-filter">
+                        <label class="portfolio-filter-label" for="design-year">Year</label>
+                        <select id="design-year" ng-model="currentYear">
+                            <option value="all">All years</option>
+                            <option value="TBD">Date TBD</option>
+                            <option value="2027">2027</option>
+                            <option value="2026">2026</option>
+                            <option value="2025">2025</option>
+                            <option value="2024">2024</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                        </select>
+                    </div>
+                    <span class="portfolio-result-count"><strong>{{visibleDesignExperience.length}}</strong> projects</span>
+                </div>
+
+                <div class="design-experience">
+                    <div class="holder-project-groups">
+                        <article class="project-group holder-project-group" ng-repeat="experience in visibleDesignExperience">
+                            <div class="project-group-header">
+                                <span class="project-group-type">{{experience.type}}</span>
+                                <h3>
+                                    <a ng-if="experience.url" href="{{experience.url}}" target="_blank" rel="noopener noreferrer">{{experience.name}}</a>
+                                    <span ng-if="!experience.url">{{experience.name}}</span>
+                                </h3>
+                            </div>
+                            <div class="project-group-grid" ng-if="experience.images">
+                                <div class="project-image" ng-repeat="project in experience.images">
+                                    <a href="{{project.image}}" data-toggle="lightbox" data-title="{{experience.name}}"
+                                        data-footer="{{project.text}}">
+                                        <img src="{{project.image}}" alt="{{experience.name}}">
+                                    </a>
+                                    <div class="project-image-caption" ng-if="project.text">
+                                        <span>{{project.text}}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
                     </div>
                 </div>
 
@@ -93,16 +88,15 @@
                     <div class="project-group" ng-repeat="group in projectGroups | filter: currentType ? {type: currentType} : ''">
                         <div class="project-group-header">
                             <span class="project-group-type">{{group.type}}</span>
-                            <h3>{{group.name}}</h3>
+                            <h3 ng-if="group.name">{{group.name}}</h3>
                         </div>
                         <div class="project-group-grid">
                             <div class="project-image" ng-repeat="project in group.items">
-                                <a href="{{project.image}}" data-toggle="lightbox" data-title="{{project.caption}}"
+                                <a href="{{project.image}}" data-toggle="lightbox" data-title="{{group.name || group.type + ' project'}}"
                                     data-footer="{{project.text}}">
-                                    <img src="{{project.image}}" alt="{{project.caption}}">
+                                    <img src="{{project.image}}" alt="{{group.name || group.type + ' project'}}">
                                 </a>
-                                <div class="project-image-caption">
-                                    <strong>{{project.caption}}</strong>
+                                <div class="project-image-caption" ng-if="project.text">
                                     <span>{{project.text}}</span>
                                 </div>
                             </div>

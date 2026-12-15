@@ -7,7 +7,45 @@ var projects = angular.module('projects', []);
 
 projects.controller('pro', function($scope){
   $scope.currentType = undefined;
+  $scope.currentYear = 'all';
   $scope.types = ['Commercial','Educational','Hospitality','Residential','Furniture'];
+
+  $scope.designExperience = [
+    { name: 'Sansiri Residence', type: 'Residential', galleryCaption: 'R.01' },
+    { name: 'Patom Village: Eco-agriculture Learning Centre', type: 'Educational', url: 'https://www.patom.com/', galleryCaption: 'E.01.ECO VILLAGE' },
+    { name: 'Wonder Planet Game Arcade', type: 'Commercial', url: 'https://www.facebook.com/photo/?fbid=3357509890928649&set=pcb.3357520500927588', galleryCaption: 'C.06.WONDER PLANET' },
+    { name: 'The Energy Permanent Exhibition at National Science Museum', type: 'Educational' },
+    { name: 'Neur Koo: Beef Noodle Restaurant', type: 'Commercial', galleryCaption: 'C.03.BEEF NOODLE RESTAURANT' },
+    { name: 'CAMP: Japanese Curry Restaurant', type: 'Commercial', galleryCaption: 'C.01.CAMP' },
+    { name: 'Japanese Barbecue Restaurant', type: 'Commercial', galleryCaption: 'C.02.JAPANESE BARBECUE' },
+    { name: 'Loft House', type: 'Residential', galleryCaption: 'R.02' },
+    { name: 'Smoking Temporary Exhibition at Thai Health Promotion Foundation', type: 'Educational' },
+    { name: 'Regional Science Centre in Chiangmai', type: 'Educational' },
+    { name: 'Regional Science Centre in Phrae', type: 'Educational' },
+    { name: 'Natural History Museum in Chiangmai', type: 'Educational' },
+    { name: 'Sahapat Alternative Energy Learning Centre', type: 'Educational' },
+    { name: 'Science Train', type: 'Educational' },
+    { name: 'Biodiversity Centre', type: 'Educational' },
+    { name: 'Mathematics Exhibition', type: 'Educational' },
+    { name: 'Biotechnology Exhibition', type: 'Educational' },
+    { name: 'Salt & Rice Exhibition', type: 'Educational' },
+    { name: 'Nanotechnology Exhibition', type: 'Educational' },
+    { name: 'Trace Fossils Exhibition', type: 'Educational' },
+    { name: 'Taxidermy Exhibition', type: 'Educational' },
+    { name: 'Antarctic Exhibition', type: 'Educational' },
+    { name: 'Turtle Exhibition', type: 'Educational' },
+    { name: 'Marie Curie Exhibition', type: 'Educational' },
+    { name: 'National Music Centre (Calgary, Canada)', type: 'Educational' },
+    { name: 'St Fagans National History Museum (Cardiff, UK)', type: 'Educational' },
+    { name: 'Lešic Dimitri Palace (Korcula, Croatia)', type: 'Hospitality' },
+    { name: 'Sri Panwa Luxury Hotel & Resort', type: 'Hospitality' },
+    { name: 'Nimmanaradi Vacation Residence', type: 'Residential' },
+    { name: 'River Mansion Service Apartment', type: 'Residential' },
+    { name: 'Issara@42 Service Apartment', type: 'Residential' },
+    { name: 'Madison Residence', type: 'Residential' },
+    { name: 'Assukul’s Residence', type: 'Residential' },
+    { name: 'Suthidej’s Residence', type: 'Residential' }
+  ];
 
   function groupProjects(items) {
     var groups = {};
@@ -15,7 +53,8 @@ projects.controller('pro', function($scope){
     items.forEach(function(project) {
       if (!groups[project.caption]) {
         groups[project.caption] = {
-          name: project.caption,
+          caption: project.caption,
+          name: project.caption.replace(/^[A-Z]\.\d+(?:\.|$)/, ''),
           type: project.type,
           items: []
         };
@@ -44,25 +83,25 @@ projects.controller('pro', function($scope){
     },
     {
       image: 'img/commercial/img08b.png',
-      caption: 'C.02',
+      caption: 'C.02.JAPANESE BARBECUE',
       type: 'Commercial',
 	    text: ''
     },
     {
       image: 'img/commercial/img09b.png',
-      caption: 'C.02',
+      caption: 'C.02.JAPANESE BARBECUE',
       type: 'Commercial',
 	    text: ''
     },
     {
       image: 'img/commercial/img24b.png',
-      caption: 'C.03',
+      caption: 'C.03.BEEF NOODLE RESTAURANT',
       type: 'Commercial',
 	    text: ''
     },
     {
       image: 'img/commercial/img25b.png',
-      caption: 'C.03',
+      caption: 'C.03.BEEF NOODLE RESTAURANT',
       type: 'Commercial',
 	    text: ''
     },
@@ -176,31 +215,31 @@ projects.controller('pro', function($scope){
     } ,
     {
       image: 'img/educational/img55b.png',
-      caption: 'E.02.FINNSKOGEN',
+      caption: 'E.02.Finnskogen Design Competition',
       type: 'Educational',
 	    text: ''
     } ,
     {
       image: 'img/educational/img56b.png',
-      caption: 'E.02.FINNSKOGEN',
+      caption: 'E.02.Finnskogen Design Competition',
       type: 'Educational',
 	    text: ''
     } ,
     {
       image: 'img/educational/img57b.png',
-      caption: 'E.02.FINNSKOGEN',
+      caption: 'E.02.Finnskogen Design Competition',
       type: 'Educational',
 	    text: ''
     },
     {
       image: 'img/educational/img58b.png',
-      caption: 'E.02.FINNSKOGEN',
+      caption: 'E.02.Finnskogen Design Competition',
       type: 'Educational',
 	    text: ''
     },
     {
       image: 'img/educational/img59b.png',
-      caption: 'E.02.FINNSKOGEN',
+      caption: 'E.02.Finnskogen Design Competition',
       type: 'Educational',
 	    text: ''
     },
@@ -320,61 +359,84 @@ projects.controller('pro', function($scope){
     },
     {
       image: 'img/residential/img15b.png',
-      caption: 'R.03',
+      caption: 'R.03.Chiang Mai Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img16b.png',
-      caption: 'R.03',
+      caption: 'R.03.Chiang Mai Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img17b.png',
-      caption: 'R.03',
+      caption: 'R.03.Chiang Mai Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img18b.png',
-      caption: 'R.03',
+      caption: 'R.03.Chiang Mai Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img19b.png',
-      caption: 'R.03',
+      caption: 'R.03.Chiang Mai Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img20b.png',
-      caption: 'R.04',
+      caption: 'R.04.Bangkok Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img21b.png',
-      caption: 'R.04',
+      caption: 'R.04.Bangkok Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img22b.png',
-      caption: 'R.04',
+      caption: 'R.04.Bangkok Residence',
       type: 'Residential',
 	    text: ''
     },
     {
       image: 'img/residential/img23b.png',
-      caption: 'R.04',
+      caption: 'R.04.Bangkok Residence',
       type: 'Residential',
 	    text: ''
     }
   ];
 
   $scope.projectGroups = groupProjects($scope.projects);
+
+  $scope.designExperience.forEach(function(experience) {
+    if (!experience.year) experience.year = 'TBD';
+    if (experience.galleryCaption) {
+      $scope.projectGroups = $scope.projectGroups.filter(function(group) {
+        if (group.caption !== experience.galleryCaption) return true;
+        experience.images = group.items;
+        return false;
+      });
+    }
+  });
+
+  function updateVisibleDesignExperience() {
+    $scope.visibleDesignExperience = $scope.designExperience.filter(function(experience) {
+      var categoryMatch = $scope.currentType === undefined || experience.type === $scope.currentType;
+      var yearMatch = $scope.currentYear === 'all' || experience.year === $scope.currentYear;
+      return categoryMatch && yearMatch;
+    });
+  }
+
+  $scope.$watch('currentType', updateVisibleDesignExperience);
+  $scope.$watch('currentYear', updateVisibleDesignExperience);
+  updateVisibleDesignExperience();
 });
 
 angular.element(function() {
