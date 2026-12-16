@@ -12,11 +12,11 @@
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
     <script src="/webpage/script.js"></script>
-    <link rel="stylesheet" type="text/css" href="/webpage/style.css?v=20261215-golden-brown-hover">
+    <link rel="stylesheet" type="text/css" href="/webpage/style.css?v=20261216-industrial-filter">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.2.0/ekko-lightbox.min.js"></script>
-    <script src="projects.js?v=20261216-lesic-dimitri"></script>
+    <script src="projects.js?v=20261216-project-details"></script>
 
 </head>
 
@@ -55,7 +55,12 @@
                             <option value="2023">2023</option>
                             <option value="2022">2022</option>
                             <option value="2016">2016</option>
+                            <option value="2015">2015</option>
+                            <option value="2014">2014</option>
+                            <option value="2013">2013</option>
                             <option value="2012">2012</option>
+                            <option value="2011">2011</option>
+                            <option value="2010">2010</option>
                             <option value="2009">2009</option>
                             <option value="2008">2008</option>
                             <option value="2007">2007</option>
@@ -75,11 +80,12 @@
                                 </h3>
                             </div>
                             <p ng-if="experience.description">{{experience.description}}</p>
+                            <p ng-if="experience.summary">{{experience.summary}}</p>
                             <div class="project-group-grid" ng-if="experience.images">
                                 <div class="project-image" ng-repeat="project in experience.images">
                                     <a href="{{project.image}}" data-toggle="lightbox" data-title="{{experience.name}}"
                                         data-footer="{{project.text || experience.imageCredit}}">
-                                        <img src="{{project.image}}" alt="{{experience.name}}">
+                                        <img src="{{project.image}}" alt="{{experience.name}}" ng-class="{'image-contain': project.contain}">
                                     </a>
                                     <div class="project-image-caption" ng-if="project.text">
                                         <span>{{project.text}}</span>

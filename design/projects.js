@@ -8,18 +8,28 @@ var projects = angular.module('projects', []);
 projects.controller('pro', function($scope){
   $scope.currentType = undefined;
   $scope.currentYear = 'all';
-  $scope.types = ['Commercial','Educational','Hospitality','Residential','Furniture'];
+  $scope.types = ['Commercial','Educational','Hospitality','Industrial','Residential','Furniture'];
 
   $scope.designExperience = [
     { name: 'Sansiri Residence', type: 'Residential', galleryCaption: 'R.01', description: 'Collaborator: PAON Architects' },
     { name: 'Patom Village: Eco-agriculture Learning Centre', type: 'Educational', url: 'https://www.patom.com/', galleryCaption: 'E.01.ECO VILLAGE' },
-    { name: 'Wonder Planet Game Arcade', type: 'Commercial', url: 'https://www.facebook.com/photo/?fbid=3357509890928649&set=pcb.3357520500927588', galleryCaption: 'C.06.WONDER PLANET', description: 'Collaborator: Twodoors Studio' },
+    {
+      name: 'Wonder Planet Game Arcade',
+      type: 'Commercial',
+      year: '2016',
+      dateLabel: '2016',
+      url: 'https://www.facebook.com/photo/?fbid=3357509890928649&set=pcb.3357520500927588',
+      galleryCaption: 'C.06.WONDER PLANET',
+      description: 'Collaborator: Twodoors Studio',
+      summary: 'Concept design for a 1,800 sqm arcade at The Mall Korat, Thailand, inspired by busy streets in Tokyo.'
+    },
     {
       name: 'The Energy Permanent Exhibition at National Science Museum (preliminary design)',
       type: 'Educational',
       year: '2016',
       dateLabel: 'March 2016',
       description: 'Collaborator: Proud Interiors',
+      summary: 'A preliminary design to renovate the museum’s energy tunnel, including a new exterior concept and interactive exhibits.',
       images: [
         '01', '02', '03', '04', '05', '06', '07', '08', '09',
         '10', '11', '12', '13', '14', '15', '16', '17', '18'
@@ -30,11 +40,59 @@ projects.controller('pro', function($scope){
     { name: 'Neur Koo: Beef Noodle Restaurant', type: 'Commercial', galleryCaption: 'C.03.BEEF NOODLE RESTAURANT' },
     { name: 'CAMP: Japanese Curry Restaurant', type: 'Commercial', galleryCaption: 'C.01.CAMP' },
     { name: 'Japanese Barbecue Restaurant', type: 'Commercial', galleryCaption: 'C.02.JAPANESE BARBECUE' },
+    {
+      name: 'Green Corner Organic Food Shop',
+      type: 'Commercial',
+      year: '2015',
+      dateLabel: '2015',
+      galleryCaption: 'C.04'
+    },
+    {
+      name: 'Carine, Accessories Shop',
+      type: 'Commercial',
+      year: '2013',
+      dateLabel: '2013',
+      galleryCaption: 'C.05'
+    },
+    {
+      name: 'House of Fabric Screen Printing Machine',
+      type: 'Industrial',
+      year: '2010',
+      dateLabel: '2010',
+      description: 'Nakorn Pratom, Thailand · 450 sqm',
+      summary: 'A low-cost building designed for natural ventilation and shade. Work included conceptual design, construction detailing and documentation, and project coordination through construction.',
+      images: [
+        { image: 'img/industrial/screen-printing-sketch.jpg' },
+        { image: 'img/industrial/screen-printing-01.jpg' },
+        { image: 'img/industrial/screen-printing-02.jpg' },
+        { image: 'img/industrial/screen-printing-03.jpg' },
+        { image: 'img/industrial/screen-printing-04.jpg' }
+      ]
+    },
+    {
+      name: 'Ice-cream Shop',
+      type: 'Commercial',
+      year: '2007',
+      dateLabel: '2007',
+      description: 'At _ISM Interior Architecture',
+      galleryCaption: 'C.07'
+    },
     { name: 'Loft House', type: 'Residential', galleryCaption: 'R.02' },
     { name: 'Smoking Temporary Exhibition at Thai Health Promotion Foundation', type: 'Educational' },
     { name: 'Regional Science Centre in Chiangmai', type: 'Educational' },
     { name: 'Regional Science Centre in Phrae', type: 'Educational' },
-    { name: 'Natural History Museum in Chiangmai', type: 'Educational' },
+    {
+      name: 'Natural History Museum in Chiangmai',
+      type: 'Educational',
+      year: '2014',
+      dateLabel: '2014',
+      description: 'At National Science Museum',
+      summary: 'Conceptual design for a 4,000 sqm, two-storey museum at Maejo University in Chiang Mai, Thailand. The proposal reinterpreted traditional vernacular roofs and was approved by the university committee.',
+      images: [
+        { image: 'img/educational/natural-history-museum-concept.jpg', contain: true },
+        { image: 'img/educational/natural-history-museum-proposal.jpg', contain: true }
+      ]
+    },
     { name: 'Sahapat Alternative Energy Learning Centre', type: 'Educational' },
     { name: 'Science Train', type: 'Educational' },
     { name: 'Biodiversity Centre', type: 'Educational' },
@@ -45,6 +103,20 @@ projects.controller('pro', function($scope){
     { name: 'Trace Fossils Exhibition', type: 'Educational' },
     { name: 'Taxidermy Exhibition', type: 'Educational' },
     { name: 'Antarctic Exhibition', type: 'Educational' },
+    {
+      name: 'The World at Home',
+      type: 'Educational',
+      year: '2011',
+      dateLabel: '2011',
+      description: 'Collaborators: University College London, The Geffrye Museum of the Home',
+      summary: 'An exhibition project developed as part of UCL’s Museum and Site Interpretation course, including poster mock-ups and exhibition content.',
+      images: [
+        { image: 'img/educational/world-at-home-mockup-01.jpg', text: 'Poster mock-up' },
+        { image: 'img/educational/world-at-home-mockup-02.jpg', text: 'Poster mock-up' },
+        { image: 'img/educational/world-at-home-fireplace.jpg', text: 'Source: The Geffrye Museum of the Home' },
+        { image: 'img/educational/world-at-home-team.jpg', text: 'Source: The Geffrye Museum of the Home' }
+      ]
+    },
     {
       name: 'Eye of the Sky Temporary Exhibition',
       type: 'Educational',
@@ -85,14 +157,25 @@ projects.controller('pro', function($scope){
       description: 'Collaborators: National Science Museum, Embassy of Poland in Thailand',
       images: [{ image: 'img/educational/marie-curie-exhibition.png', text: 'Image: Manager Online newspaper' }]
     },
-    { name: 'National Music Centre (Calgary, Canada)', type: 'Educational' },
-    { name: 'St Fagans National History Museum (Cardiff, UK)', type: 'Educational' },
+    {
+      name: 'National Music Centre (Calgary, Canada)',
+      type: 'Educational',
+      description: 'At Haley Sharpe Design',
+      summary: 'Exhibition ideas developed during a design internship.'
+    },
+    {
+      name: 'St Fagans National History Museum (Cardiff, UK)',
+      type: 'Educational',
+      description: 'At Haley Sharpe Design',
+      summary: 'Furniture drawings produced during a design internship.'
+    },
     {
       name: 'Lešic Dimitri Palace (Korcula, Croatia)',
       type: 'Hospitality',
       year: '2009',
       dateLabel: '2009',
       description: 'At _ISM Interior Architecture',
+      summary: 'Furniture drawings developed with senior designers for interiors inspired by Marco Polo’s journey.',
       galleryCaption: 'H.01'
     },
     {
@@ -102,7 +185,23 @@ projects.controller('pro', function($scope){
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
       description: 'At _ISM Interior Architecture',
+      summary: 'Visual presentations, material selections and technical drawings for pool villas, under the supervision of senior designers.',
       galleryCaption: 'H.02'
+    },
+    {
+      name: 'The Last Pavillion',
+      type: 'Residential',
+      year: '2008',
+      dateLabel: '2008',
+      description: 'Collaborator: Alina Nasomyont',
+      summary: 'Honorable mention in the “Can I change the world?” design competition by LPN Development PCL. Bangkok, Thailand · 10,000 sqm. Expanded families and structures, natural ventilation, trees and edible walls.',
+      images: [
+        { image: 'img/residential/last-pavillion-04.png' },
+        { image: 'img/residential/last-pavillion-01.png' },
+        { image: 'img/residential/last-pavillion-02.png' },
+        { image: 'img/residential/last-pavillion-03.png' },
+        { image: 'img/residential/last-pavillion-05.png' }
+      ]
     },
     { name: 'Nimmanaradi Vacation Residence', type: 'Residential' },
     { name: 'River Mansion Service Apartment', type: 'Residential' },
@@ -223,6 +322,12 @@ projects.controller('pro', function($scope){
       caption: 'C.07',
       type: 'Commercial',
 	    text: ''
+    },
+    {
+      image: 'img/commercial/ice-cream-shop.jpg',
+      caption: 'C.07',
+      type: 'Commercial',
+      text: ''
     },
     {
       image: 'img/educational/img45b.png',

@@ -675,6 +675,10 @@ p {
   object-fit: cover;
 }
 
+.project-image img.image-contain {
+  object-fit: contain;
+}
+
 .project-image-caption {
   display: grid;
   gap: 4px;
@@ -1729,6 +1733,17 @@ a:not(.primary-btn):not(.secondary-btn):focus-visible {
 .holder-project-card h4 a,
 .holder-project-card h4 span {
   color: var(--text);
+}
+
+@media (max-width: 991px) {
+  .portfolio-toolbar,
+  .portfolio-filter-group {
+    flex-wrap: wrap;
+  }
+
+  .portfolio-year-filter {
+    margin-left: 0;
+  }
 }
 
 @media (max-width: 768px) {
