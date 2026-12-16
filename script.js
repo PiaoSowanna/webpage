@@ -17,6 +17,9 @@ app.directive('carousel', function() {
 
 app.controller('FrontPageCarousel', function($scope){
   $scope.slides = [
+    { imageL: '/webpage/img/home-timber-interior.jpg', imageP: '/webpage/img/home-timber-interior.jpg', caption: 'Timber interior with a dark ceiling' },
+    { imageL: '/webpage/img/home-landscape-exterior.jpg', imageP: '/webpage/img/home-landscape-exterior.jpg', caption: 'Building exterior in a wooded landscape' },
+    { imageL: '/webpage/img/home-library-interior.jpg', imageP: '/webpage/img/home-library-interior.jpg', caption: 'Library interior with a central courtyard' },
     { imageL: '/webpage/img/Home carousel 05.png', imageP: '/webpage/img/Home carousel 05.png', caption: 'Sansiri Residence living room' },
     { imageL: '/webpage/design/img/commercial/img24b.png', imageP: '/webpage/design/img/commercial/img24b.png', caption: 'Neur Koo beef noodle restaurant' },
     { imageL: '/webpage/design/img/residential/img12b.jpg', imageP: '/webpage/design/img/residential/img12b.jpg', caption: 'Loft House living room' },
