@@ -11,10 +11,22 @@ projects.controller('pro', function($scope){
   $scope.types = ['Commercial','Educational','Hospitality','Residential','Furniture'];
 
   $scope.designExperience = [
-    { name: 'Sansiri Residence', type: 'Residential', galleryCaption: 'R.01' },
+    { name: 'Sansiri Residence', type: 'Residential', galleryCaption: 'R.01', description: 'Collaborator: PAON Architects' },
     { name: 'Patom Village: Eco-agriculture Learning Centre', type: 'Educational', url: 'https://www.patom.com/', galleryCaption: 'E.01.ECO VILLAGE' },
-    { name: 'Wonder Planet Game Arcade', type: 'Commercial', url: 'https://www.facebook.com/photo/?fbid=3357509890928649&set=pcb.3357520500927588', galleryCaption: 'C.06.WONDER PLANET' },
-    { name: 'The Energy Permanent Exhibition at National Science Museum', type: 'Educational' },
+    { name: 'Wonder Planet Game Arcade', type: 'Commercial', url: 'https://www.facebook.com/photo/?fbid=3357509890928649&set=pcb.3357520500927588', galleryCaption: 'C.06.WONDER PLANET', description: 'Collaborator: Twodoors Studio' },
+    {
+      name: 'The Energy Permanent Exhibition at National Science Museum (preliminary design)',
+      type: 'Educational',
+      year: '2016',
+      dateLabel: 'March 2016',
+      description: 'Collaborator: Proud Interiors',
+      images: [
+        '01', '02', '03', '04', '05', '06', '07', '08', '09',
+        '10', '11', '12', '13', '14', '15', '16', '17', '18'
+      ].map(function(number) {
+        return { image: 'img/educational/energy-' + number + '.png' };
+      })
+    },
     { name: 'Neur Koo: Beef Noodle Restaurant', type: 'Commercial', galleryCaption: 'C.03.BEEF NOODLE RESTAURANT' },
     { name: 'CAMP: Japanese Curry Restaurant', type: 'Commercial', galleryCaption: 'C.01.CAMP' },
     { name: 'Japanese Barbecue Restaurant', type: 'Commercial', galleryCaption: 'C.02.JAPANESE BARBECUE' },
@@ -33,8 +45,46 @@ projects.controller('pro', function($scope){
     { name: 'Trace Fossils Exhibition', type: 'Educational' },
     { name: 'Taxidermy Exhibition', type: 'Educational' },
     { name: 'Antarctic Exhibition', type: 'Educational' },
-    { name: 'Turtle Exhibition', type: 'Educational' },
-    { name: 'Marie Curie Exhibition', type: 'Educational' },
+    {
+      name: 'Eye of the Sky Temporary Exhibition',
+      type: 'Educational',
+      year: '2012',
+      dateLabel: '2012',
+      description: 'Collaborators: National Science Museum, German Federal Ministry of Education and Research, German Academic Exchange Service',
+      imageCredit: 'Images: Thairath and Manager Online',
+      images: [
+        { image: 'img/educational/eye-of-the-sky-sketch.jpg' },
+        { image: 'img/educational/eye-of-the-sky-plan.jpg' },
+        { image: 'img/educational/eye-of-the-sky-01.webp' },
+        { image: 'img/educational/eye-of-the-sky-02.webp' },
+        { image: 'img/educational/eye-of-the-sky-03.jpg' },
+        { image: 'img/educational/eye-of-the-sky-04.jpg' }
+      ]
+    },
+    {
+      name: 'Turtle Exhibition',
+      type: 'Educational',
+      year: '2012',
+      dateLabel: '2012',
+      description: 'Collaborator: National Science Museum',
+      imageCredit: 'Images: Amon Phunsawat and Manager Online',
+      images: [
+        { image: 'img/educational/turtle-a01.png' },
+        { image: 'img/educational/turtle-a02.png' },
+        { image: 'img/educational/turtle-t01.jpg' },
+        { image: 'img/educational/turtle-t02.jpg' },
+        { image: 'img/educational/turtle-t03.jpg' },
+        { image: 'img/educational/turtle-t04.png' }
+      ]
+    },
+    {
+      name: 'Marie Curie Temporary Exhibition',
+      type: 'Educational',
+      year: '2012',
+      dateLabel: '2012',
+      description: 'Collaborators: National Science Museum, Embassy of Poland in Thailand',
+      images: [{ image: 'img/educational/marie-curie-exhibition.png', text: 'Image: Manager Online newspaper' }]
+    },
     { name: 'National Music Centre (Calgary, Canada)', type: 'Educational' },
     { name: 'St Fagans National History Museum (Cardiff, UK)', type: 'Educational' },
     { name: 'Lešic Dimitri Palace (Korcula, Croatia)', type: 'Hospitality' },
