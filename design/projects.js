@@ -87,8 +87,23 @@ projects.controller('pro', function($scope){
     },
     { name: 'National Music Centre (Calgary, Canada)', type: 'Educational' },
     { name: 'St Fagans National History Museum (Cardiff, UK)', type: 'Educational' },
-    { name: 'Lešic Dimitri Palace (Korcula, Croatia)', type: 'Hospitality' },
-    { name: 'Sri Panwa Luxury Hotel & Resort', type: 'Hospitality' },
+    {
+      name: 'Lešic Dimitri Palace (Korcula, Croatia)',
+      type: 'Hospitality',
+      year: '2009',
+      dateLabel: '2009',
+      description: 'At _ISM Interior Architecture',
+      galleryCaption: 'H.01'
+    },
+    {
+      name: 'Sri Panwa Luxury Hotel & Resort',
+      type: 'Hospitality',
+      year: '2009',
+      years: ['2007', '2008', '2009'],
+      dateLabel: '2007–2009',
+      description: 'At _ISM Interior Architecture',
+      galleryCaption: 'H.02'
+    },
     { name: 'Nimmanaradi Vacation Residence', type: 'Residential' },
     { name: 'River Mansion Service Apartment', type: 'Residential' },
     { name: 'Issara@42 Service Apartment', type: 'Residential' },
@@ -479,7 +494,8 @@ projects.controller('pro', function($scope){
   function updateVisibleDesignExperience() {
     $scope.visibleDesignExperience = $scope.designExperience.filter(function(experience) {
       var categoryMatch = $scope.currentType === undefined || experience.type === $scope.currentType;
-      var yearMatch = $scope.currentYear === 'all' || experience.year === $scope.currentYear;
+      var yearMatch = $scope.currentYear === 'all' || experience.year === $scope.currentYear ||
+        (experience.years && experience.years.indexOf($scope.currentYear) !== -1);
       return categoryMatch && yearMatch;
     });
   }
