@@ -20,8 +20,8 @@ projects.controller('pro', function($scope){
       dateLabel: '2016',
       url: 'https://www.facebook.com/photo/?fbid=3357509890928649&set=pcb.3357520500927588',
       galleryCaption: 'C.06.WONDER PLANET',
-      description: 'Collaborator: Twodoors Studio',
-      summary: 'Concept design for a 1,800 sqm arcade at The Mall Korat, Thailand, inspired by busy streets in Tokyo.'
+      description: 'Collaborator: Patcharin Kachanubal · For Twodoors Studio',
+      summary: 'Preliminary design for a 1,800 sqm arcade at The Mall Korat, Thailand, based on Twodoors Studio’s Japanese Streets concept. The client’s contractor built the arcade without construction drawings or site inspections from the design team. The clients emphasized a crowded arrangement of game machines and avoiding steps in selling areas.'
     },
     {
       name: 'The Energy Permanent Exhibition at National Science Museum (preliminary design)',
@@ -37,9 +37,25 @@ projects.controller('pro', function($scope){
         return { image: 'img/educational/energy-' + number + '.png' };
       })
     },
-    { name: 'Neur Koo: Beef Noodle Restaurant', type: 'Commercial', galleryCaption: 'C.03.BEEF NOODLE RESTAURANT' },
+    {
+      name: 'Neur Koo: Beef Noodle Restaurant',
+      type: 'Commercial',
+      year: '2015',
+      dateLabel: '2015',
+      galleryCaption: 'C.03.BEEF NOODLE RESTAURANT',
+      description: 'Collaborator: Dhrin Anantamongkolchai',
+      summary: 'A freelance renovation in Bangkok, Thailand, creating a friendlier noodle shop in a low-ceilinged space shared with a second restaurant. The 100 sqm project included conceptual design, construction detailing and documentation, and construction inspection.'
+    },
     { name: 'CAMP: Japanese Curry Restaurant', type: 'Commercial', galleryCaption: 'C.01.CAMP' },
-    { name: 'Japanese Barbecue Restaurant', type: 'Commercial', galleryCaption: 'C.02.JAPANESE BARBECUE' },
+    {
+      name: 'Japanese Barbecue Restaurant',
+      type: 'Commercial',
+      year: '2015',
+      dateLabel: '2015',
+      galleryCaption: 'C.02.JAPANESE BARBECUE',
+      description: 'Collaborator: Dhrin Anantamongkolchai',
+      summary: 'A freelance renovation in Bangkok, Thailand, inspired by a Japanese fish market. One of the owners guided the incorporation of typical Japanese shop details. The 100 sqm project included conceptual design, construction detailing and documentation, and construction inspection.'
+    },
     {
       name: 'Green Corner Organic Food Shop',
       type: 'Commercial',
@@ -77,7 +93,24 @@ projects.controller('pro', function($scope){
       description: 'At _ISM Interior Architecture',
       galleryCaption: 'C.07'
     },
-    { name: 'Loft House', type: 'Residential', galleryCaption: 'R.02' },
+    {
+      name: 'Loft House',
+      type: 'Residential',
+      year: '2015',
+      dateLabel: '2015',
+      galleryCaption: 'R.02',
+      description: 'Collaborator: Dhrin Anantamongkolchai',
+      summary: 'A loft-style interior for a young couple. After an initial darker design appealed to one client, the design introduced more wood to create an atmosphere comfortable for both.'
+    },
+    {
+      name: 'Bangkok Residence',
+      type: 'Residential',
+      year: '2015',
+      dateLabel: '2015',
+      galleryCaption: 'R.04.Bangkok Residence',
+      description: 'Collaborator: Dhrin Anantamongkolchai',
+      summary: 'A freelance renovation in Bangkok, Thailand, for a house being passed from parents to children. Existing furniture was refreshed and recombined alongside new elements, including a marble shrine base, a minimal lamp over an antique Chinese dining table, and grey wooden built-ins. Work included conceptual design, construction detailing and documentation, and construction inspection.'
+    },
     { name: 'Smoking Temporary Exhibition at Thai Health Promotion Foundation', type: 'Educational' },
     { name: 'Regional Science Centre in Chiangmai', type: 'Educational' },
     { name: 'Regional Science Centre in Phrae', type: 'Educational' },
@@ -321,6 +354,20 @@ projects.controller('pro', function($scope){
 	    text: ''
     },
     {
+      image: 'img/commercial/wonder-planet-layout-02.jpg',
+      caption: 'C.06.WONDER PLANET',
+      type: 'Commercial',
+      contain: true,
+      text: 'Layout study'
+    },
+    {
+      image: 'img/commercial/wonder-planet-layout-01.jpg',
+      caption: 'C.06.WONDER PLANET',
+      type: 'Commercial',
+      contain: true,
+      text: 'Layout study'
+    },
+    {
       image: 'img/commercial/img30b.png',
       caption: 'C.06.WONDER PLANET',
       type: 'Commercial',
@@ -549,9 +596,10 @@ projects.controller('pro', function($scope){
 	    text: ''
     },
     {
-      image: 'img/residential/img13b.jpg',
+      image: 'img/residential/loft-house-dining-kitchen.jpg',
       caption: 'R.02',
       type: 'Residential',
+      contain: true,
 	    text: ''
     },
     {
