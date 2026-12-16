@@ -93,13 +93,39 @@ projects.controller('pro', function($scope){
         { image: 'img/educational/natural-history-museum-proposal.jpg', contain: true }
       ]
     },
-    { name: 'Sahapat Alternative Energy Learning Centre', type: 'Educational' },
+    {
+      name: 'Sahapat Alternative Energy Learning Centre',
+      type: 'Educational',
+      year: '2013',
+      years: ['2012', '2013'],
+      dateLabel: '2012–2013',
+      description: 'At National Science Museum',
+      summary: 'Conceptual design for a 1,000 sqm permanent exhibition in Rachaburi, Thailand. A two-storey office building and garden were to be transformed into a community science centre exploring sustainable living and green industry through interactive media and games, powered by solar cells.',
+      images: [
+        { image: 'img/educational/sahapat-energy-00-03.jpg' },
+        { image: 'img/educational/sahapat-energy-00-02.jpg' },
+        { image: 'img/educational/sahapat-energy-03-01.jpg', contain: true },
+        { image: 'img/educational/sahapat-energy-05-01.jpg' },
+        { image: 'img/educational/sahapat-energy-04-02.jpg' },
+        { image: 'img/educational/sahapat-energy-04-01.jpg' }
+      ]
+    },
     { name: 'Science Train', type: 'Educational' },
     { name: 'Biodiversity Centre', type: 'Educational' },
     { name: 'Mathematics Exhibition', type: 'Educational' },
     { name: 'Biotechnology Exhibition', type: 'Educational' },
     { name: 'Salt & Rice Exhibition', type: 'Educational' },
-    { name: 'Nanotechnology Exhibition', type: 'Educational' },
+    {
+      name: 'Nanotechnology Exhibition',
+      type: 'Educational',
+      images: [
+        { image: 'img/educational/nanotechnology-zoning.jpg', contain: true, text: 'Zoning sketch' },
+        { image: 'img/educational/nanotechnology-exhibit-plan.jpg', contain: true, text: 'Exhibit plan' },
+        { image: 'img/educational/nanotechnology-lighting-plan.jpg', contain: true, text: 'Lighting plan' },
+        { image: 'img/educational/nanotechnology-overlay-plan.jpg', contain: true, text: 'Exhibit and lighting overlay' },
+        { image: 'img/educational/nanotechnology-exhibition.jpg', text: 'Image: NSM' }
+      ]
+    },
     { name: 'Trace Fossils Exhibition', type: 'Educational' },
     { name: 'Taxidermy Exhibition', type: 'Educational' },
     { name: 'Antarctic Exhibition', type: 'Educational' },
@@ -208,7 +234,14 @@ projects.controller('pro', function($scope){
     { name: 'Issara@42 Service Apartment', type: 'Residential' },
     { name: 'Madison Residence', type: 'Residential' },
     { name: 'Assukul’s Residence', type: 'Residential' },
-    { name: 'Suthidej’s Residence', type: 'Residential' }
+    {
+      name: 'Suthidej’s Residence',
+      type: 'Residential',
+      year: '2006',
+      dateLabel: '2006',
+      description: 'At _ISM Interior Architecture',
+      images: [{ image: 'img/residential/suthidej-residence-elevation.jpg', contain: true }]
+    }
   ];
 
   function groupProjects(items) {
