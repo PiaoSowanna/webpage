@@ -27,6 +27,7 @@ app.controller('FrontPageCarousel', function($scope){
     { imageL: '/webpage/img/home-patom-exterior.png', imageP: '/webpage/img/home-patom-exterior.png', caption: 'Patom Village learning centre exterior' },
     { imageL: '/webpage/design/img/educational/img54b.png', imageP: '/webpage/design/img/educational/img54b.png', caption: 'Patom Village learning centre cafe' },
     { imageL: '/webpage/img/home-uselessland-welcome.png', imageP: '/webpage/img/home-uselessland-welcome.png', caption: 'Uselessland: the land of unusual creativity' },
+    { imageL: '/webpage/learning/img/events/bkkdw-exhibition-photo.jpg', imageP: '/webpage/learning/img/events/bkkdw-exhibition-photo.jpg', caption: 'Bangkok Design Week exhibition' },
     { imageL: '/webpage/img/home-team-workshop.jpg', imageP: '/webpage/img/home-team-workshop.jpg', caption: 'Participants at a team workshop' },
     { imageL: '/webpage/img/home-uselessland-workshop-moments.jpg', imageP: '/webpage/img/home-uselessland-workshop-moments.jpg', caption: 'Participants sharing ideas at a workshop' },
     { imageL: '/webpage/img/home-uselessland-workshop.jpg', imageP: '/webpage/img/home-uselessland-workshop.jpg', caption: 'Participants at a Uselessland workshop' }
