@@ -135,7 +135,7 @@ projects.controller('pro', function($scope){
       dateLabel: '2015',
       description: 'Collaborator: DesignLAB',
       images: [
-        '01', '02', '03', '04', '06', '07', '08', '09'
+        '01', '02', '03', '04', '06', '09'
       ].map(function(number) {
         return { image: 'img/educational/smoking-exhibition-' + number + '.jpg', contain: true };
       })
@@ -147,7 +147,7 @@ projects.controller('pro', function($scope){
       years: ['2012', '2013', '2014'],
       dateLabel: '2012–2014',
       description: 'At National Science Museum',
-      summary: 'Designed small-scale exhibitions, served on procurement committees for medium-scale exhibitions and as committee secretary for large-scale projects, and assisted directors with exhibition and architectural design decisions for science exhibitions and museums across Thailand.',
+      summary: 'Served on procurement committees for medium-scale exhibitions and as committee secretary for large-scale projects, and assisted directors with exhibition and architectural design decisions for science exhibitions and museums across Thailand.',
       images: [
         { image: 'img/educational/regional-science-centres.png', contain: true, text: 'Images: NSM and Pico Thailand' },
         { image: 'img/educational/toad-museum.jpg', contain: true, text: 'Image: LIFESTER' }
@@ -294,6 +294,7 @@ projects.controller('pro', function($scope){
       type: 'Hospitality',
       year: '2009',
       dateLabel: '2009',
+      url: 'https://www.ldpalace.com',
       description: 'At _ISM Interior Architecture',
       summary: 'Furniture drawings developed with senior designers for interiors inspired by Marco Polo’s journey.',
       galleryCaption: 'H.01'
@@ -304,6 +305,7 @@ projects.controller('pro', function($scope){
       year: '2009',
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
+      url: 'https://www.sripanwa.com',
       description: 'At _ISM Interior Architecture',
       summary: 'Visual presentations, material selections and technical drawings for pool villas, under the supervision of senior designers.',
       galleryCaption: 'H.02'
@@ -524,12 +526,6 @@ projects.controller('pro', function($scope){
 	    text: ''
     },
     {
-      image: 'img/commercial/img31b.png',
-      caption: 'C.06.WONDER PLANET',
-      type: 'Commercial',
-	    text: ''
-    },
-    {
       image: 'img/commercial/img32b.png',
       caption: 'C.06.WONDER PLANET',
       type: 'Commercial',
@@ -565,6 +561,12 @@ projects.controller('pro', function($scope){
       caption: 'C.06.WONDER PLANET',
       type: 'Commercial',
       contain: true
+    },
+    {
+      image: 'img/commercial/img31b.png',
+      caption: 'C.06.WONDER PLANET',
+      type: 'Commercial',
+      text: ''
     },
     {
       image: 'img/commercial/img35b.png',
