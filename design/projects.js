@@ -8,11 +8,19 @@ var projects = angular.module('projects', []);
 projects.controller('pro', function($scope){
   $scope.currentType = undefined;
   $scope.currentYear = 'all';
-  $scope.types = ['Commercial','Educational','Hospitality','Industrial','Residential','Furniture'];
+  $scope.types = ['Commercial','Educational','Hospitality','Industrial','Residential','Furniture','Public Space'];
 
   $scope.designExperience = [
     { name: 'Sansiri Residence', type: 'Residential', galleryCaption: 'R.01', description: 'Collaborator: PAON Architects' },
-    { name: 'Patom Village: Eco-agriculture Learning Centre', type: 'Educational', url: 'https://www.patom.com/', galleryCaption: 'E.01.ECO VILLAGE' },
+    {
+      name: 'Patom Village: Eco-agriculture Learning Centre',
+      type: 'Educational',
+      year: '2017',
+      dateLabel: '2017',
+      url: 'https://www.patom.com/',
+      galleryCaption: 'E.01.ECO VILLAGE',
+      summary: 'A 2,000 sqm transformation of the Thai Village cultural centre at Sampran Riverside in Nakorn Pratom, Thailand, into an eco-living learning centre. Work included content design, conceptual design and construction documentation, as well as playground equipment, interactive stations and graphic design guidelines.'
+    },
     {
       name: 'Wonder Planet Game Arcade',
       type: 'Commercial',
@@ -60,8 +68,10 @@ projects.controller('pro', function($scope){
       name: 'Green Corner Organic Food Shop',
       type: 'Commercial',
       year: '2015',
-      dateLabel: '2015',
-      galleryCaption: 'C.04'
+      years: ['2012', '2015'],
+      dateLabel: '2012 & 2015',
+      galleryCaption: 'C.04',
+      summary: 'Commissioned to design two shops, one in 2012 and another in 2015.'
     },
     {
       name: 'Carine, Accessories Shop',
@@ -111,9 +121,38 @@ projects.controller('pro', function($scope){
       description: 'Collaborator: Dhrin Anantamongkolchai',
       summary: 'A freelance renovation in Bangkok, Thailand, for a house being passed from parents to children. Existing furniture was refreshed and recombined alongside new elements, including a marble shrine base, a minimal lamp over an antique Chinese dining table, and grey wooden built-ins. Work included conceptual design, construction detailing and documentation, and construction inspection.'
     },
-    { name: 'Smoking Temporary Exhibition at Thai Health Promotion Foundation', type: 'Educational' },
-    { name: 'Regional Science Centre in Chiangmai', type: 'Educational' },
-    { name: 'Regional Science Centre in Phrae', type: 'Educational' },
+    {
+      name: 'Chiang Mai Residence',
+      type: 'Residential',
+      year: '2016',
+      dateLabel: '2016',
+      galleryCaption: 'R.03.Chiang Mai Residence'
+    },
+    {
+      name: 'Smoking Temporary Exhibition at Thai Health Promotion Foundation',
+      type: 'Educational',
+      year: '2015',
+      dateLabel: '2015',
+      description: 'Collaborator: DesignLAB',
+      images: [
+        '01', '02', '03', '04', '06', '07', '08', '09'
+      ].map(function(number) {
+        return { image: 'img/educational/smoking-exhibition-' + number + '.jpg', contain: true };
+      })
+    },
+    {
+      name: 'Regional Science Centres in Chiang Mai and Phrae & The Toad Museum',
+      type: 'Educational',
+      year: '2014',
+      years: ['2012', '2013', '2014'],
+      dateLabel: '2012–2014',
+      description: 'At National Science Museum',
+      summary: 'Designed small-scale exhibitions, served on procurement committees for medium-scale exhibitions and as committee secretary for large-scale projects, and assisted directors with exhibition and architectural design decisions for science exhibitions and museums across Thailand.',
+      images: [
+        { image: 'img/educational/regional-science-centres.png', contain: true, text: 'Images: NSM and Pico Thailand' },
+        { image: 'img/educational/toad-museum.jpg', contain: true, text: 'Image: LIFESTER' }
+      ]
+    },
     {
       name: 'Natural History Museum in Chiangmai',
       type: 'Educational',
@@ -143,11 +182,34 @@ projects.controller('pro', function($scope){
         { image: 'img/educational/sahapat-energy-04-01.jpg' }
       ]
     },
-    { name: 'Science Train', type: 'Educational' },
-    { name: 'Biodiversity Centre', type: 'Educational' },
-    { name: 'Mathematics Exhibition', type: 'Educational' },
-    { name: 'Biotechnology Exhibition', type: 'Educational' },
-    { name: 'Salt & Rice Exhibition', type: 'Educational' },
+    {
+      name: 'National Science Museum: Temporary and Travelling Exhibitions',
+      type: 'Educational',
+      year: '2014',
+      years: ['2012', '2013', '2014'],
+      dateLabel: '2012–2014',
+      description: 'At National Science Museum',
+      summary: 'Conceptual and layout design for around 50 small exhibitions across Thailand, including Science Train, Biodiversity Centre, Mathematics, Biotechnology, Salt & Rice, Trace Fossils, Taxidermy and Antarctic exhibitions. Working to short deadlines, I made quick sketches for exhibits, cases and layouts, which NSM construction staff or contractors then built.',
+      images: [
+        { image: 'img/educational/nsm-digital-art-layout.webp', contain: true },
+        { image: 'img/educational/nsm-cites-layout.webp', contain: true },
+        { image: 'img/educational/nsm-plan-2013-ground-floor.webp', contain: true },
+        { image: 'img/educational/nsm-water-forum-trees.webp', contain: true },
+        { image: 'img/educational/nsm-water-forum-plan.webp', contain: true },
+        { image: 'img/educational/nsm-exhibition-plan.webp', contain: true },
+        { image: 'img/educational/nsm-plan-2013-upper-floor.webp', contain: true },
+        { image: 'img/educational/nsm-saha-layout.webp', contain: true },
+        { image: 'img/educational/nsm-exhibition-sketch.webp', contain: true },
+        { image: 'img/educational/nsm-exhibition-perspective.webp', contain: true },
+        { image: 'img/educational/nsm-educa-plan.webp', contain: true },
+        { image: 'img/educational/nsm-eye-of-the-sky-plan.webp', contain: true },
+        { image: 'img/educational/nsm-eyes-furniture-plan.webp', contain: true },
+        { image: 'img/educational/nsm-cites-exhibit-sketch.webp', contain: true },
+        { image: 'img/educational/nsm-fossil-exhibition-sketch.webp', contain: true },
+        { image: 'img/educational/nsm-phatthalung-plan.webp', contain: true },
+        { image: 'img/educational/nsm-bangrak-plan.webp', contain: true }
+      ]
+    },
     {
       name: 'Nanotechnology Exhibition',
       type: 'Educational',
@@ -159,9 +221,6 @@ projects.controller('pro', function($scope){
         { image: 'img/educational/nanotechnology-exhibition.jpg', text: 'Image: NSM' }
       ]
     },
-    { name: 'Trace Fossils Exhibition', type: 'Educational' },
-    { name: 'Taxidermy Exhibition', type: 'Educational' },
-    { name: 'Antarctic Exhibition', type: 'Educational' },
     {
       name: 'The World at Home',
       type: 'Educational',
@@ -219,12 +278,14 @@ projects.controller('pro', function($scope){
     {
       name: 'National Music Centre (Calgary, Canada)',
       type: 'Educational',
+      url: 'https://haleysharpe.com',
       description: 'At Haley Sharpe Design',
       summary: 'Exhibition ideas developed during a design internship.'
     },
     {
       name: 'St Fagans National History Museum (Cardiff, UK)',
       type: 'Educational',
+      url: 'https://haleysharpe.com',
       description: 'At Haley Sharpe Design',
       summary: 'Furniture drawings produced during a design internship.'
     },
@@ -262,11 +323,81 @@ projects.controller('pro', function($scope){
         { image: 'img/residential/last-pavillion-05.png' }
       ]
     },
-    { name: 'Nimmanaradi Vacation Residence', type: 'Residential' },
-    { name: 'River Mansion Service Apartment', type: 'Residential' },
-    { name: 'Issara@42 Service Apartment', type: 'Residential' },
-    { name: 'Madison Residence', type: 'Residential' },
-    { name: 'Assukul’s Residence', type: 'Residential' },
+    {
+      name: 'The Others: Because of Changes, the Balance Remains',
+      type: 'Public Space',
+      year: '2009',
+      dateLabel: '2009',
+      description: 'Collaborator: Sutah Schonrungroj · ASA International Architectural Competition · Thailand · 1,000 sqm',
+      summary: 'There are two similarities between the place and the voice. First, we create them. Second, they need spaces. One occurs for another. A person stands. Another one speaks. Another one listens. Someone is absent. Appearing and disappearing. Ups and downs. Equilibrium – because of changes, the balance remains.',
+      images: [{ image: 'img/public-space/the-others.png', contain: true }]
+    },
+    {
+      name: 'Jan’s Residence',
+      type: 'Residential',
+      year: '2010',
+      dateLabel: '2010',
+      summary: 'Conceptual design.',
+      images: [
+        '01', '02', '03', '06', '07', '08a', '10'
+      ].map(function(number) {
+        return { image: 'img/residential/jan-' + number + '.jpg', contain: true };
+      })
+    },
+    {
+      name: 'Nimmanaradi Vacation Residence',
+      type: 'Residential',
+      year: '2009',
+      years: ['2007', '2008', '2009'],
+      dateLabel: '2007–2009',
+      description: 'At _ISM Interior Architecture'
+    },
+    {
+      name: 'River Mansion Service Apartment',
+      type: 'Residential',
+      year: '2009',
+      years: ['2007', '2008', '2009'],
+      dateLabel: '2007–2009',
+      description: 'At _ISM Interior Architecture'
+    },
+    {
+      name: 'Issara@42 Service Apartment',
+      type: 'Residential',
+      year: '2009',
+      years: ['2007', '2008', '2009'],
+      dateLabel: '2007–2009',
+      description: 'At _ISM Interior Architecture'
+    },
+    {
+      name: 'Madison Residence',
+      type: 'Residential',
+      year: '2009',
+      years: ['2007', '2008', '2009'],
+      dateLabel: '2007–2009',
+      description: 'At _ISM Interior Architecture',
+      summary: 'Work from conceptual design through construction drawings and construction inspection.',
+      images: [
+        'L1050285', 'L1050289', 'L1050291', 'L1050303', 'L1050314', 'L1050319', 'P1020223'
+      ].map(function(name) {
+        return { image: 'img/residential/madison-' + name + '.jpg', contain: true };
+      })
+    },
+    {
+      name: 'Assakul’s Residence',
+      type: 'Residential',
+      year: '2009',
+      years: ['2007', '2008', '2009'],
+      dateLabel: '2007–2009',
+      description: 'At _ISM Interior Architecture Workshop',
+      summary: 'Illustration and construction documentation for a residence in Thailand. The perspectives were hand drawn and painted in Photoshop, while elevations were produced in AutoCAD.',
+      images: [
+        { image: 'img/residential/assakul-perspective-01.jpg', contain: true },
+        { image: 'img/residential/assakul-perspective-02.jpg', contain: true },
+        { image: 'img/residential/assakul-living.jpg', contain: true },
+        { image: 'img/residential/assakul-powder-room.jpg', contain: true },
+        { image: 'img/residential/assakul-bedroom.jpg', contain: true }
+      ]
+    },
     {
       name: 'Suthidej’s Residence',
       type: 'Residential',
@@ -348,10 +479,29 @@ projects.controller('pro', function($scope){
 	    text: ''
     },
     {
+      image: 'img/commercial/green-corner-01.jpg',
+      caption: 'C.04',
+      type: 'Commercial',
+      contain: true,
+      text: '2012'
+    },
+    {
       image: 'img/commercial/img29b.png',
       caption: 'C.05',
       type: 'Commercial',
 	    text: ''
+    },
+    {
+      image: 'img/commercial/carine-01.jpg',
+      caption: 'C.05',
+      type: 'Commercial',
+      contain: true
+    },
+    {
+      image: 'img/commercial/carine-02.jpg',
+      caption: 'C.05',
+      type: 'Commercial',
+      contain: true
     },
     {
       image: 'img/commercial/wonder-planet-layout-02.jpg',
@@ -396,6 +546,25 @@ projects.controller('pro', function($scope){
       caption: 'C.06.WONDER PLANET',
       type: 'Commercial',
 	    text: ''
+    },
+    {
+      image: 'img/commercial/wonder-planet-chillpainai.jpg',
+      caption: 'C.06.WONDER PLANET',
+      type: 'Commercial',
+      contain: true,
+      text: 'Image: Chillpainai'
+    },
+    {
+      image: 'img/commercial/wonder-planet-site-01.jpg',
+      caption: 'C.06.WONDER PLANET',
+      type: 'Commercial',
+      contain: true
+    },
+    {
+      image: 'img/commercial/wonder-planet-site-02.jpg',
+      caption: 'C.06.WONDER PLANET',
+      type: 'Commercial',
+      contain: true
     },
     {
       image: 'img/commercial/img35b.png',
@@ -464,6 +633,27 @@ projects.controller('pro', function($scope){
 	    text: ''
     } ,
     {
+      image: 'img/educational/patom-learning-tools.png',
+      caption: 'E.01.ECO VILLAGE',
+      type: 'Educational',
+      contain: true,
+      text: 'Learning tools and interactive stations'
+    },
+    {
+      image: 'img/educational/patom-graphic-guidelines.png',
+      caption: 'E.01.ECO VILLAGE',
+      type: 'Educational',
+      contain: true,
+      text: 'Graphic design guidelines'
+    },
+    {
+      image: 'img/educational/patom-material-selection.jpg',
+      caption: 'E.01.ECO VILLAGE',
+      type: 'Educational',
+      contain: true,
+      text: 'Material selection'
+    },
+    {
       image: 'img/educational/img55b.png',
       caption: 'E.02.Finnskogen Design Competition',
       type: 'Educational',
@@ -524,16 +714,34 @@ projects.controller('pro', function($scope){
 	    text: ''
     },
     {
-      image: 'img/hospitality/img41b.png',
+      image: 'img/hospitality/sri-panwa-section.jpg',
       caption: 'H.02',
       type: 'Hospitality',
-	    text: ''
+      contain: true
+    },
+    {
+      image: 'img/hospitality/sri-panwa-night-section.jpg',
+      caption: 'H.02',
+      type: 'Hospitality',
+      contain: true
     },
     {
       image: 'img/hospitality/img42b.png',
       caption: 'H.02',
       type: 'Hospitality',
 	    text: ''
+    },
+    {
+      image: 'img/hospitality/sri-panwa-veranda.jpg',
+      caption: 'H.02',
+      type: 'Hospitality',
+      contain: true
+    },
+    {
+      image: 'img/hospitality/sri-panwa-living-room.jpg',
+      caption: 'H.02',
+      type: 'Hospitality',
+      contain: true
     },
     {
       image: 'img/hospitality/img43b.png',
@@ -661,6 +869,12 @@ projects.controller('pro', function($scope){
       caption: 'R.04.Bangkok Residence',
       type: 'Residential',
 	    text: ''
+    },
+    {
+      image: 'img/residential/bangkok-residence-library.jpg',
+      caption: 'R.04.Bangkok Residence',
+      type: 'Residential',
+      contain: true
     }
   ];
 
