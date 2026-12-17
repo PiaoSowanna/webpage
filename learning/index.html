@@ -10,7 +10,7 @@
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
   <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
   <script src="/webpage/script.js"></script>
-  <link rel="stylesheet" type="text/css" href="/webpage/style.css?v=20261217-matched-project-spacing">
+  <link rel="stylesheet" type="text/css" href="/webpage/style.css?v=20261217-toolkit-link-hover">
 </head>
 <body ng-app="anomalist">
 
@@ -138,6 +138,7 @@
             <div><dt>Materials</dt><dd>Fabric, colour & texture</dd></div>
             <div><dt>Related kit</dt><dd>Fabric collage to lamp</dd></div>
             <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+            <div><dt>Collaborator</dt><dd><a href="https://www.facebook.com/MeamtarnArtwork" target="_blank" rel="noopener noreferrer">MeamtarnArtwork</a></dd></div>
           </dl>
           <a class="learning-project-link" href="https://www.uselessland.com/workshops/fabriccollage" target="_blank" rel="noopener noreferrer">Workshop details</a>
         </div>
@@ -181,7 +182,9 @@
             <div><dt>Fee</dt><dd>THB 2,500 proposed</dd></div>
             <div><dt>Focus</dt><dd>Garden planning</dd></div>
             <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+            <div><dt>Collaborator</dt><dd><a href="https://www.facebook.com/ChoopChooJai.Landscape" target="_blank" rel="noopener noreferrer">Choop•Choo•Jai Landscape Design</a></dd></div>
           </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/articles/gardendesign" target="_blank" rel="noopener noreferrer">Workshop details</a>
         </div>
       </article>
 
@@ -649,6 +652,7 @@
           <dl>
             <div><dt>Format</dt><dd>Art workshop</dd></div>
             <div><dt>Medium</dt><dd>Acrylic</dd></div>
+            <div><dt>Collaborator</dt><dd><a href="https://www.facebook.com/seeenaaam" target="_blank" rel="noopener noreferrer">SeeeNaaam</a></dd></div>
           </dl>
         </div>
       </article>
@@ -844,7 +848,8 @@ $(document).ready(function() {
       ? '/webpage/learning/img/' + filename
       : '/webpage/learning/img/toolkits/' + filename;
     image.css({
-      backgroundImage: 'linear-gradient(145deg, rgba(17,17,17,.08), rgba(17,17,17,.55)), url("' + imagePath + '")',
+      backgroundImage: 'url("' + imagePath + '")',
+      backgroundColor: '#fff',
       backgroundPosition: 'center',
       backgroundSize: 'cover'
     });

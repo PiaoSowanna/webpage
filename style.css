@@ -1123,17 +1123,18 @@ p {
   }
 
 }
-.learning-project-image { display: flex; align-items: flex-end; height: 230px; padding: 18px; color: #fff; }
+.learning-project-image { display: flex; align-items: flex-end; height: 230px; padding: 18px; background-color: #fff; color: #fff; }
 .learning-project-image span { padding: 8px 12px; border: 1px solid rgba(255,255,255,.45); border-radius: 999px; background: rgba(17,17,17,.36); font-size: 0.875rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 800; }
 .learning-project-image--workshop { background: linear-gradient(145deg, rgba(31,42,55,.2), rgba(31,42,55,.72)), #8392a0; }
 .learning-project-image--digital { background: linear-gradient(145deg, rgba(41,72,88,.12), rgba(41,72,88,.78)), #9db1b8; }
-.learning-project-image--uselessland { background-image: linear-gradient(145deg, rgba(17,17,17,.08), rgba(17,17,17,.55)), url('/webpage/learning/img/uselessland-creations-preview.png'); background-position: center; background-size: cover; }
-.learning-project-image--sparkplus { background-image: linear-gradient(145deg, rgba(17,17,17,.08), rgba(17,17,17,.55)), url('/webpage/learning/img/sparkplus-home-preview.png'); background-position: center; background-size: cover; }
+.learning-project-image--uselessland { background-image: url('/webpage/learning/img/uselessland-creations-preview.png'); background-position: center; background-size: cover; }
+.learning-project-image--sparkplus { background-image: url('/webpage/learning/img/sparkplus-home-preview.png'); background-position: center; background-size: cover; }
 .learning-project-image--event { background: linear-gradient(145deg, rgba(62,58,54,.12), rgba(62,58,54,.75)), #b4a28e; }
 .learning-project-image--forum { background: linear-gradient(145deg, rgba(42,60,65,.12), rgba(42,60,65,.75)), #91aaa8; }
 .learning-project-copy dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; margin: 0; padding-top: 16px; border-top: 1px solid var(--line); }
 .learning-project-copy dt { color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .learning-project-copy dd { margin: 3px 0 0; color: var(--text); font-size: 0.875rem; }
+.learning-project-copy dd a { color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
 .learning-project-toolbar {
   display: flex;
   align-items: end;
