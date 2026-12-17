@@ -8,13 +8,13 @@
                 <span class = "icon-bar"></span>
                 <span class = "icon-bar"></span>
             </button>
-            <a class="navbar-brand" href="/webpage/">CHAYANON</a>
+            <a class="navbar-brand" ng-href="{{siteRoot}}">CHAYANON</a>
         </div>  
     <div class="collapse navbar-collapse" id="myNavbar">
         <ul class="nav navbar-nav navbar-right" role="menu" aria-labelledby="menu">
-            <li ng-class="{'active': active == 'SPATIAL'}"><a href="/webpage/design">SPATIAL</a></li>
-            <li ng-class="{'active': active == 'TOOLKIT'}"><a href="/webpage/learning">TOOLKIT</a></li>
-            <li ng-class="{'active': active == 'ABOUT'}"><a href="/webpage/about">About</a></li>
+            <li ng-class="{'active': active == 'SPATIAL'}"><a ng-href="{{siteRoot}}design/">SPATIAL</a></li>
+            <li ng-class="{'active': active == 'TOOLKIT'}"><a ng-href="{{siteRoot}}learning/">TOOLKIT</a></li>
+            <li ng-class="{'active': active == 'ABOUT'}"><a ng-href="{{siteRoot}}about/">About</a></li>
         </ul>
     </div>
     </div>
