@@ -29,6 +29,7 @@ projects.controller('pro', function($scope){
       type: 'Educational',
       year: '2017',
       dateLabel: '2017',
+      description: 'Collaborator: Sangchoke Sibunruang',
       galleryCaption: 'E.02.Finnskogen Design Competition'
     },
     {
@@ -38,6 +39,7 @@ projects.controller('pro', function($scope){
       dateLabel: '2017',
       url: 'https://www.patom.com/',
       galleryCaption: 'E.01.ECO VILLAGE',
+      description: 'Collaborators: Nithit Bunchakorn, Tharadon Teerawanitchanan, Chavisa Rotrattanadumrong, Ronnakorn Rotrattanadumrong',
       summary: 'A 2,000 sqm transformation of the Thai Village cultural centre at Sampran Riverside in Nakorn Pratom, Thailand, into an eco-living learning centre. Work included content design, conceptual design and construction documentation, as well as playground equipment, interactive stations and graphic design guidelines.'
     },
     {
@@ -55,7 +57,7 @@ projects.controller('pro', function($scope){
       type: 'Educational',
       year: '2016',
       dateLabel: 'March 2016',
-      description: 'Collaborator: Proud Interiors',
+      description: 'Collaborators: Proud Interiors, Nithit Bunchakorn, Temsiri Pothipattananon, Kankanid Mitrpakdee',
       summary: 'A preliminary design to renovate the museum’s energy tunnel, including a new exterior concept and interactive exhibits.',
       images: [
         '01', '02', '03', '04', '05', '06', '07', '08', '09',
