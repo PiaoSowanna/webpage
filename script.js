@@ -3,7 +3,7 @@ var app = angular.module('anomalist', []);
 
 app.directive('topMenu', function() {
    return {
-      templateUrl: siteRoot + 'menu.html?v=20261217-domain-paths',
+      templateUrl: siteRoot + 'menu.html?v=20261217-portfolio-urls',
       link: function(scope) { scope.siteRoot = siteRoot; },
       scope: {
         active: '@'

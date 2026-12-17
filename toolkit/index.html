@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <title>CHAYANON - TOOLKIT</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../learning/">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
+  <script src="../script.js?v=20261217-portfolio-urls"></script>
+  <link rel="stylesheet" type="text/css" href="../style.css?v=20261217-domain-paths">
+</head>
+<body ng-app="anomalist">
+
+<div top-menu active="TOOLKIT"></div>
+
+<main class="learning-page">
+  <section class="learning-hero">
+    <div>
+      <h1>Toolkit</h1>
+    </div>
+    <div class="learning-hero-copy">
+      <p>Digital tools, workshops, kits, competitions and events that help people explore and share ideas.</p>
+      <p>Collaborators: Gib Srisuk, Earn Chavisa, Ping Wachirapan, Anun Thani and Sew Suchiraporn.</p>
+      <p>Partners: National Science Museum, Bangkok Design Week, Thailand Creative &amp; Design Center, and B2S Club at Central Department Store.</p>
+    </div>
+  </section>
+
+  <section class="learning-coming-soon">
+    <div class="learning-project-toolbar">
+      <div class="learning-filter-group" aria-label="Filter projects by category">
+        <span class="learning-filter-label">Category</span>
+        <button class="learning-filter active" type="button" data-category="all">All</button>
+        <button class="learning-filter" type="button" data-category="digital-platform">Digital Platform</button>
+        <button class="learning-filter" type="button" data-category="workshop">Workshops</button>
+        <button class="learning-filter" type="button" data-category="event">Events</button>
+        <button class="learning-filter" type="button" data-category="competition">Competitions</button>
+        <button class="learning-filter" type="button" data-category="exhibition">Exhibitions</button>
+        <button class="learning-filter" type="button" data-category="kit">Self-guided kits</button>
+      </div>
+
+      <div class="learning-filter-group learning-year-filter" aria-label="Filter projects by year">
+        <label class="learning-filter-label" for="learning-year">Year</label>
+        <select id="learning-year">
+          <option value="all">All years</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+        </select>
+      </div>
+
+      <p class="learning-result-count" aria-live="polite"><strong>29</strong> projects</p>
+    </div>
+
+    <div class="learning-project-grid">
+      <article class="learning-project-card" data-category="digital-platform" data-year="2026" data-ongoing="true">
+        <div class="learning-project-image learning-project-image--sparkplus"><span>Digital Platform</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2026–present · Creativity assessment</p>
+          <h3>SparkPlus: Creative-thinking Assessments</h3>
+          <p>A creativity assessment platform that helps people understand and develop their creative thinking.</p>
+          <dl>
+            <div><dt>Role</dt><dd>Co-founder</dd></div>
+            <div><dt>Focus</dt><dd>Creative thinking</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/sparkplus/" target="_blank" rel="noopener noreferrer">Visit SparkPlus</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="digital-platform" data-year="2022" data-ongoing="true">
+        <div class="learning-project-image learning-project-image--uselessland"><span>Digital Platform</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2022–present · Creative community</p>
+          <h3>Uselessland: Anyone Can Create</h3>
+          <p>A DIY invention community sharing unusual tools, workshops, challenges, and creative learning experiences.</p>
+          <dl>
+            <div><dt>Role</dt><dd>Co-founder</dd></div>
+            <div><dt>Focus</dt><dd>Invention & creativity</dd></div>
+            <div><dt>Award</dt><dd>3rd Prize, Asia-Pacific Microsoft Azure AI Hackathon</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com" target="_blank" rel="noopener noreferrer">Visit Uselessland</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop event" data-year="2026">
+        <div class="learning-project-image learning-project-image--event"><span>Children's Day</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">9 January 2026 · Chiang Mai</p>
+          <h3>Tinker Table</h3>
+          <dl>
+            <div><dt>Event</dt><dd>Tinker Town by Glom Glom</dd></div>
+            <div><dt>Location</dt><dd>VP City Park, Chiang Mai</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--workshop"><span>Workshop</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">Recurring programme · 2 hours 30 minutes · 2025</p>
+          <h3>Little Inventor Workshop</h3>
+          <dl>
+            <div><dt>Target</dt><dd>Grades 1–6</dd></div>
+            <div><dt>Focus</dt><dd>Invention & making</dd></div>
+            <div><dt>Activities</dt><dd>Explore, build, share</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/workshops/littleinventor" target="_blank">Official details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--forum"><span>Chindogu</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">1 hour 30 minutes · Listed 2024 and 2025</p>
+          <h3>Chindogu – Strange Tools Workshop</h3>
+          <dl>
+            <div><dt>Focus</dt><dd>Strange tool design</dd></div>
+            <div><dt>Process</dt><dd>Prototype & present</dd></div>
+            <div><dt>Materials</dt><dd>Available materials</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/workshops/chindogu" target="_blank">Official details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--event"><span>Art & craft</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">9 November 2024</p>
+          <h3>Fabric Collage Workshop</h3>
+          <dl>
+            <div><dt>Focus</dt><dd>Fabric collage</dd></div>
+            <div><dt>Materials</dt><dd>Fabric, colour & texture</dd></div>
+            <div><dt>Related kit</dt><dd>Fabric collage to lamp</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+            <div><dt>Collaborator</dt><dd><a href="https://www.facebook.com/MeamtarnArtwork" target="_blank" rel="noopener noreferrer">MeamtarnArtwork</a></dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/workshops/fabriccollage" target="_blank" rel="noopener noreferrer">Workshop details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--workshop"><span>Creative thinking</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">4 May 2024</p>
+          <h3>How to Create New Ideas</h3>
+          <dl>
+            <div><dt>Focus</dt><dd>Idea generation</dd></div>
+            <div><dt>Method</dt><dd>Unconventional thinking</dd></div>
+            <div><dt>Outcome</dt><dd>Ideas communicated</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--forum"><span>For kids</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">26 July 2025</p>
+          <h3>Chindogu for Kids</h3>
+          <dl>
+            <div><dt>Audience</dt><dd>Children</dd></div>
+            <div><dt>Format</dt><dd>Hands-on workshop</dd></div>
+            <div><dt>Focus</dt><dd>Child-led invention</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025 2026">
+        <div class="learning-project-image learning-project-image--event"><span>Garden design</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">16 March 2025 · 13:00–16:00; 29 November 2026</p>
+          <h3>Design Your Own Garden</h3>
+          <dl>
+            <div><dt>Venue</dt><dd>To be confirmed</dd></div>
+            <div><dt>Fee</dt><dd>THB 2,500 proposed</dd></div>
+            <div><dt>Focus</dt><dd>Garden planning</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+            <div><dt>Collaborator</dt><dd><a href="https://www.facebook.com/ChoopChooJai.Landscape" target="_blank" rel="noopener noreferrer">Choop•Choo•Jai Landscape Design</a></dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/articles/gardendesign" target="_blank" rel="noopener noreferrer">Workshop details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2026">
+        <div class="learning-project-image learning-project-image--workshop"><span>SCAMPER</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">26 September 2026</p>
+          <h3>Watercraft: Build a Water Vehicle with SCAMPER</h3>
+          <dl>
+            <div><dt>Method</dt><dd>SCAMPER</dd></div>
+            <div><dt>Outcome</dt><dd>Prototype</dd></div>
+            <div><dt>Location</dt><dd>TCDC Ubon Ratchathani</dd></div>
+            <div><dt>Collaboration</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/watercraft" target="_blank" rel="noopener noreferrer">View Watercraft kit</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024 2025 2026">
+        <div class="learning-project-image learning-project-image--forum"><span>Chindogu</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2024 (on-site); 15 June 2024 (online); 26 July 2025; 26 September 2026</p>
+          <h3>Chindogu: Strange Tools</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Hands-on workshop</dd></div>
+            <div><dt>Focus</dt><dd>Unusual invention</dd></div>
+            <div><dt>Locations & format</dt><dd>Ubon Ratchathani, Bangkok, Chiang Mai, Chiang Rai, Chonburi, Surat Thani & online</dd></div>
+            <div><dt>Collaboration</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/workshops/chindogu" target="_blank" rel="noopener noreferrer">Official details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--event"><span>Ideation</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">4 May 2024</p>
+          <h3>How to Create New Ideas and Communicate Ideas</h3>
+          <dl>
+            <div><dt>Focus</dt><dd>Ideation & communication</dd></div>
+            <div><dt>Format</dt><dd>Facilitated workshop</dd></div>
+            <div><dt>Outcome</dt><dd>Ideas shared clearly</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--workshop"><span>Online</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">15 June 2024</p>
+          <h3>Chindogu Workshop (Online)</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Online</dd></div>
+            <div><dt>Focus</dt><dd>Digital ideation</dd></div>
+            <div><dt>Activity</dt><dd>Present inventions</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--forum"><span>On-site</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2024</p>
+          <h3>Chindogu Workshop (On-site)</h3>
+          <dl>
+            <div><dt>Format</dt><dd>On-site</dd></div>
+            <div><dt>Activity</dt><dd>Prototype & present</dd></div>
+            <div><dt>Focus</dt><dd>Problem-solving</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2022 2023">
+        <div class="learning-project-image learning-project-image--forum"><span>Competition</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">11 November 2022 – 4 January 2023</p>
+          <h3>Bangkok's Strange Tools</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Urban problem tools</dd></div>
+            <div><dt>Materials</dt><dd>Ordinary or reused</dd></div>
+            <div><dt>Exhibition</dt><dd>4–12 February 2023</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/events/bkkdw2023" target="_blank">Event details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2023">
+        <div class="learning-project-image learning-project-image--workshop"><span>ASEAN challenge</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">20 March – 28 May 2023</p>
+          <h3>STRANGE TOOLS GOING ASEAN</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Neighbourhood problem</dd></div>
+            <div><dt>Materials</dt><dd>Everyday objects</dd></div>
+            <div><dt>Region</dt><dd>Southeast Asia</dd></div>
+            <div><dt>Partner</dt><dd>National Science Museum</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/events/strangetools-asean-2023" target="_blank">Event details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2023">
+        <div class="learning-project-image learning-project-image--event"><span>DIY challenge</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">27 November – 13 December 2023</p>
+          <h3>Creative Max Weekend: DIY Survival Tools</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Survival tool</dd></div>
+            <div><dt>Materials</dt><dd>Paper or books</dd></div>
+            <div><dt>Theme</dt><dd>Crisis situations</dd></div>
+            <div><dt>Partner</dt><dd>B2S Club</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/events/cmw2023" target="_blank">Event details</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2022">
+        <div class="learning-project-image learning-project-image--forum"><span>Costume challenge</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">23 October – 4 November 2022</p>
+          <h3>Halloween Costume Challenge '22</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Unusual costume</dd></div>
+            <div><dt>Focus</dt><dd>Creative making</dd></div>
+            <div><dt>Value</dt><dd>Self-expression</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2023">
+        <div class="learning-project-image learning-project-image--workshop"><span>Strange tools</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">27 February – 31 March 2023</p>
+          <h3>B2S's 3-in-1 Strange Tools</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>3-in-1 strange tool</dd></div>
+            <div><dt>Focus</dt><dd>Problem-solving</dd></div>
+            <div><dt>Format</dt><dd>DIY competition</dd></div>
+            <div><dt>Partner</dt><dd>B2S Club</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2022">
+        <div class="learning-project-image learning-project-image--event"><span>Gift design</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">July 2022</p>
+          <h3>5-Baht Gift for My Love</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Creative gift</dd></div>
+            <div><dt>Budget</dt><dd>5 baht</dd></div>
+            <div><dt>Focus</dt><dd>Affordable creativity</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2022">
+        <div class="learning-project-image learning-project-image--forum"><span>Funny objects</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">May 2022</p>
+          <h3>Funny Things Competition</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Amusing object</dd></div>
+            <div><dt>Focus</dt><dd>Playfulness & humour</dd></div>
+            <div><dt>Format</dt><dd>Creative competition</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2022">
+        <div class="learning-project-image learning-project-image--workshop"><span>Lunchbox design</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">August 2022</p>
+          <h3>Creative Healthy Lunchbox</h3>
+          <dl>
+            <div><dt>Challenge</dt><dd>Lunchbox design</dd></div>
+            <div><dt>Focus</dt><dd>Health & creativity</dd></div>
+            <div><dt>Format</dt><dd>Design competition</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="exhibition" data-year="2023">
+        <div class="learning-project-image learning-project-image--forum"><span>Exhibition</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2023</p>
+          <h3>B2S Strange Tools Exhibition</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Public exhibition</dd></div>
+            <div><dt>Theme</dt><dd>Strange tools</dd></div>
+            <div><dt>Partner</dt><dd>B2S Club</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="exhibition" data-year="2023">
+        <div class="learning-project-image learning-project-image--event"><span>Bangkok Design Week</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">4–12 February 2023</p>
+          <h3>Bangkok Design Week Exhibition</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Public exhibition</dd></div>
+            <div><dt>Location</dt><dd>Bangkok Design Week</dd></div>
+            <div><dt>Content</dt><dd>Selected inventions</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2025">
+        <div class="learning-project-image learning-project-image--workshop"><span>Creative kit</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">16 November 2025</p>
+          <h3>Monster Dancing Automata Box</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Self-guided kit</dd></div>
+            <div><dt>Focus</dt><dd>Mechanics & making</dd></div>
+            <div><dt>Theme</dt><dd>Monster automata</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/dancing-monster" target="_blank" rel="noopener noreferrer">View Dancing Monster kit</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2025">
+        <div class="learning-project-image learning-project-image--forum"><span>Creative kit</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2 November 2025</p>
+          <h3>SCAMPER Watercraft Idea Box</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Idea box</dd></div>
+            <div><dt>Method</dt><dd>SCAMPER</dd></div>
+            <div><dt>Theme</dt><dd>Watercraft</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/watercraft" target="_blank" rel="noopener noreferrer">View Watercraft kit</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2022">
+        <div class="learning-project-image learning-project-image--event"><span>Creative workbook</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">25 December 2022</p>
+          <h3>Idea Workbook</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Workbook</dd></div>
+            <div><dt>Focus</dt><dd>Idea development</dd></div>
+            <div><dt>Use</dt><dd>Individual or group</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/CK06-ideaworkbook" target="_blank" rel="noopener noreferrer">View Idea Workbook</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2022">
+        <div class="learning-project-image learning-project-image--forum"><span>Creative prompt</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">25 December 2022</p>
+          <h3>Confessional Fan & Resolution Megaphone</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Making & reflection</dd></div>
+            <div><dt>Focus</dt><dd>Personal expression</dd></div>
+            <div><dt>Theme</dt><dd>Confession & resolution</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/CK05-new-years-eve" target="_blank" rel="noopener noreferrer">View Confessional Fan & Resolution Megaphone</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2022">
+        <div class="learning-project-image learning-project-image--workshop"><span>Prompt cards</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">26 November 2022</p>
+          <h3>20 Questions: Getting to Know the Creative You</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Prompt cards</dd></div>
+            <div><dt>Focus</dt><dd>Creative self-awareness</dd></div>
+            <div><dt>Use</dt><dd>Individual or guided</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/CK04-20-creative-questions" target="_blank" rel="noopener noreferrer">View 20 Questions</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2022">
+        <div class="learning-project-image learning-project-image--event"><span>Story-making</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">23 October 2022</p>
+          <h3>Tell Your Ghost Story</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Story & craft kit</dd></div>
+            <div><dt>Focus</dt><dd>Storytelling</dd></div>
+            <div><dt>Theme</dt><dd>Ghost stories</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/CK03-ghoststory" target="_blank" rel="noopener noreferrer">View Tell Your Ghost Story</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2022">
+        <div class="learning-project-image learning-project-image--workshop"><span>Idea-making</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">3 September 2022</p>
+          <h3>4D: Make New Ideas from Fruits and Vegetables</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Creative kit</dd></div>
+            <div><dt>Method</dt><dd>Object-based ideation</dd></div>
+            <div><dt>Theme</dt><dd>Food & 4D thinking</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/4D-creative-ideas-fruits-vegetables" target="_blank" rel="noopener noreferrer">View 4D creative kit</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="kit" data-year="2022">
+        <div class="learning-project-image learning-project-image--forum"><span>Chindogu kit</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">6 August 2022</p>
+          <h3>Chindogu Workshop Kit</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Workshop kit</dd></div>
+            <div><dt>Focus</dt><dd>Strange tool invention</dd></div>
+            <div><dt>Activity</dt><dd>Ideate, make, present</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+          <a class="learning-project-link" href="https://www.uselessland.com/creativekit/chindogu-workshop-kit" target="_blank" rel="noopener noreferrer">View Chindogu Workshop Kit</a>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--workshop"><span>Automata</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2025 · Multiple sessions</p>
+          <h3>Monster Dancing Automata Workshop</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Hands-on workshop</dd></div>
+            <div><dt>Location</dt><dd>Chiang Mai (December session)</dd></div>
+            <div><dt>Focus</dt><dd>Mechanisms & making</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="event" data-year="2025">
+        <div class="learning-project-image learning-project-image--event"><span>Inventor event</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2 November 2025 · 15:00–16:00</p>
+          <h3>Inventor Meet</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Meet-up</dd></div>
+            <div><dt>Focus</dt><dd>Invention & sharing</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--workshop"><span>Little Inventor</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">24 August, 26–27 July 2025</p>
+          <h3>Little Inventor: Vehicle Design</h3>
+          <dl>
+            <div><dt>Audience</dt><dd>Young inventors</dd></div>
+            <div><dt>Activity</dt><dd>Vehicle prototype</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--forum"><span>Little Inventor</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">21–22 June 2025</p>
+          <h3>Little Inventor: Musical Instruments</h3>
+          <dl>
+            <div><dt>Audience</dt><dd>Young inventors</dd></div>
+            <div><dt>Focus</dt><dd>Sound & making</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop event" data-year="2025">
+        <div class="learning-project-image learning-project-image--workshop"><span>Creative Wednesdays</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">21 and 28 May; 4, 11, 18 and 25 June 2025</p>
+          <h3>Creative Wednesdays</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Talks and workshops</dd></div>
+            <div><dt>Focus</dt><dd>Creative thinking</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2025">
+        <div class="learning-project-image learning-project-image--event"><span>Creative thinking</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2, 6, 9, 13, 16 and 20 February 2025</p>
+          <h3>Creative Thinking Workshops: Think Fast, Think Diverse, Think Different</h3>
+          <dl>
+            <div><dt>Series</dt><dd>Six sessions</dd></div>
+            <div><dt>Method</dt><dd>Creative thinking</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--workshop"><span>Brainstorming</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">5, 6, 19, 20 and 27 October 2024</p>
+          <h3>How to Brainstorm Better</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Group workshop</dd></div>
+            <div><dt>Focus</dt><dd>Brainstorming</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--forum"><span>Ideation</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">5, 6, 19, 20 and 27 October 2024</p>
+          <h3>How to Come Up with New Ideas, Part II</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Workshop series</dd></div>
+            <div><dt>Focus</dt><dd>Ideation</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="event" data-year="2024">
+        <div class="learning-project-image learning-project-image--event"><span>Talk</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">9 June 2024 · 13:00–14:30</p>
+          <h3>How to Design in a Scandinavian Style</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Talk</dd></div>
+            <div><dt>Theme</dt><dd>Scandinavian design</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="event" data-year="2024">
+        <div class="learning-project-image learning-project-image--forum"><span>Talk</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">9 June 2024 · 15:00–16:00</p>
+          <h3>Master’s Portfolio and Studying Art in Norway</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Talk</dd></div>
+            <div><dt>Topic</dt><dd>Portfolio & study abroad</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--workshop"><span>Acrylic painting</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">11 May 2024 · 11:00–13:00</p>
+          <h3>Acrylic Painting and Personal Design</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Art workshop</dd></div>
+            <div><dt>Medium</dt><dd>Acrylic</dd></div>
+            <div><dt>Collaborator</dt><dd><a href="https://www.facebook.com/seeenaaam" target="_blank" rel="noopener noreferrer">SeeeNaaam</a></dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--event"><span>Graphic design</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">11 May and 16 June 2024</p>
+          <h3>Graphic Design for Aspiring Entrepreneurs</h3>
+          <dl>
+            <div><dt>Audience</dt><dd>New entrepreneurs</dd></div>
+            <div><dt>Focus</dt><dd>Graphic design</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--forum"><span>Film</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">4 May 2024 · 15:00–16:40</p>
+          <h3>Film: Come Back Anytime</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Film programme</dd></div>
+            <div><dt>Activity</dt><dd>Screening & discussion</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--workshop"><span>Ideation</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">4 May and 8 June 2024</p>
+          <h3>How to Generate Unnecessary but Useful New Ideas</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Workshop</dd></div>
+            <div><dt>Method</dt><dd>Unusual ideation</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="workshop" data-year="2024">
+        <div class="learning-project-image learning-project-image--event"><span>Spatial design</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">27 April, 11 May and 15 June 2024</p>
+          <h3>Organising Rooms and Spaces for Happiness and Creativity</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Spatial workshop</dd></div>
+            <div><dt>Focus</dt><dd>Happiness & creativity</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="competition" data-year="2023">
+        <div class="learning-project-image learning-project-image--event"><span>Competition</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">2023</p>
+          <h3>Creative Lamp Competition</h3>
+          <dl>
+            <div><dt>Category</dt><dd>Competition</dd></div>
+            <div><dt>Focus</dt><dd>Creative product design</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="event" data-year="2023">
+        <div class="learning-project-image learning-project-image--event"><span>Creative event</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">16–17 December 2023</p>
+          <h3>Creative Max Weekend</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Online event</dd></div>
+            <div><dt>Programme</dt><dd>Talks, challenge & workshops</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="learning-project-card" data-category="event" data-year="2022 2023">
+        <div class="learning-project-image learning-project-image--forum"><span>Winter Fair</span></div>
+        <div class="learning-project-copy">
+          <p class="learning-project-meta">24 December 2022 – 28 February 2023</p>
+          <h3>Uselessland Creative Winter Fair 2023</h3>
+          <dl>
+            <div><dt>Format</dt><dd>Online fair</dd></div>
+            <div><dt>Organisation</dt><dd>Uselessland</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="site-footer-brand" href="../">HOME</a>
+  <span class="site-footer-copyright">&copy; 2027 Chayanon Sowanna</span>
+  <div class="site-footer-links">
+    <a href="https://www.linkedin.com/in/chayanonsowanna" target="_blank">LinkedIn</a>
+    <a href="../about/">About</a>
+  </div>
+</footer>
+
+<script>
+$(document).ready(function() {
+  var activeCategory = 'all';
+  var activeYear = 'all';
+
+  $('.learning-project-card').find('dl div').has('dt').filter(function() {
+    return $(this).find('dt').text().trim() === 'Organisation';
+  }).remove();
+
+  $('.learning-project-card').each(function() {
+    var card = $(this);
+    var title = card.find('h3').text().trim();
+
+    if (title === 'How to Create New Ideas and Communicate Ideas') {
+      card.remove();
+    }
+
+    if (card.attr('data-category') === 'workshop' &&
+        /^Chindogu/.test(title) && title !== 'Chindogu: Strange Tools') {
+      card.remove();
+    }
+
+    if (title === 'Design Your Own Garden') {
+      card.find('dl div').has('dt').filter(function() {
+        var label = $(this).find('dt').text().trim();
+        return label === 'Venue' || label === 'Fee' || label === 'Focus';
+      }).remove();
+    }
+
+  });
+
+  var toolkitImages = {
+    'Little Inventor Workshop': 'little-inventor-workshop-preview.png',
+    'Chindogu – Strange Tools Workshop': 'chindogu-workshop.jpg',
+    'Chindogu: Strange Tools': 'chindogu-project.jpg',
+    'Chindogu for Kids': 'chindogu-workshop.jpg',
+    'Chindogu Workshop (Online)': 'chindogu-workshop.jpg',
+    'Chindogu Workshop (On-site)': 'chindogu-workshop.jpg',
+    'Fabric Collage Workshop': 'fabric-collage-preview.jpg',
+    'How to Create New Ideas': 'how-to-create-new-ideas-preview.jpg',
+    'Design Your Own Garden': 'garden-workshop.jpg',
+    'How to Create New Ideas and Communicate Ideas': 'new-ideas.jpg',
+    'Watercraft: Build a Water Vehicle with SCAMPER': 'watercraft-preview.jpg',
+    'Monster Dancing Automata Box': 'monster-automata.jpg',
+    'Monster Dancing Automata Workshop': 'monster-automata.jpg',
+    'SCAMPER Watercraft Idea Box': 'scamper-box.jpg',
+    'Idea Workbook': 'idea-workbook-preview.png',
+    'Confessional Fan & Resolution Megaphone': 'confessional-fan-preview.png',
+    '20 Questions: Getting to Know the Creative You': '20-questions-preview.png',
+    'Tell Your Ghost Story': 'ghost-story-preview.png',
+    '4D: Make New Ideas from Fruits and Vegetables': 'creative-kit-02.jpg',
+    'Chindogu Workshop Kit': 'chindogu-soft-pencil.jpg',
+    'Creative Wednesdays': 'creative-wednesdays-preview.jpg',
+    'Creative Thinking Workshops: Think Fast, Think Diverse, Think Different': 'creative-thinking-workshops-poster.png',
+    'How to Brainstorm Better': 'brainstorm-team-workshop.jpg',
+    'How to Come Up with New Ideas, Part II': 'new-ideas-part-two-preview.jpg',
+    'How to Design in a Scandinavian Style': 'scandinavian-design-preview.jpg',
+    'Master’s Portfolio and Studying Art in Norway': 'art-school-norway-preview.jpg',
+    'Acrylic Painting and Personal Design': 'acrylic-workshop-preview.jpg',
+    'Graphic Design for Aspiring Entrepreneurs': 'graphic-design-preview.jpg',
+    'Film: Come Back Anytime': 'come-back-anytime-preview.jpg',
+    'How to Generate Unnecessary but Useful New Ideas': 'unnecessary-ideas-preview.jpg',
+    'Organising Rooms and Spaces for Happiness and Creativity': 'room-for-happiness-preview.png',
+    'Little Inventor: Vehicle Design': 'little-inventor-vehicle-preview.jpg',
+    'Little Inventor: Musical Instruments': 'little-inventor-musical-instruments.jpg',
+    'Creative Max Weekend: DIY Survival Tools': 'events/creative-max-weekend-preview.png',
+    'Creative Max Weekend': 'events/creative-max-weekend-event.jpg',
+    'Inventor Meet': 'events/inventor-meet-preview.jpg',
+    'Tinker Table': 'events/tinker-table.jpg',
+    'STRANGE TOOLS GOING ASEAN': 'events/strange-tools-asean-preview.png',
+    "Bangkok's Strange Tools": 'events/bangkok-strange-tools-preview.png',
+    'Bangkok Design Week Exhibition': 'events/bkkdw-exhibition-photo.jpg',
+    'B2S Strange Tools Exhibition': 'events/b2s-exhibition-photo.jpg',
+    "B2S's 3-in-1 Strange Tools": 'events/b2s-strange-tools-preview.png',
+    "Halloween Costume Challenge '22": 'events/halloween-challenge-preview.png',
+    'Uselessland Creative Winter Fair 2023': 'events/creative-winter-fair-preview.png',
+    'Celebrating Useless Ideas': 'events/useless-event.jpg',
+    'Starry Reuse Fashion Show': 'events/stars-space.jpg',
+    '5-Baht Gift for My Love': 'competitions/five-baht-gift.png',
+    'Creative Lamp Competition': 'competitions/creative-lamp-preview.jpg',
+    'Funny Things Competition': 'competitions/funny-things-preview.png',
+    'Creative Healthy Lunchbox': 'competitions/creative-healthy-lunchbox.jpg'
+  };
+
+  $('.learning-project-card').each(function() {
+    var card = $(this);
+    var title = card.find('h3').text().trim();
+    var filename = toolkitImages[title];
+    if (!filename) return;
+
+    var image = card.find('.learning-project-image');
+    var imagePath = filename.indexOf('events/') === 0 || filename.indexOf('competitions/') === 0
+      ? 'img/' + filename
+      : 'img/toolkits/' + filename;
+    image.css({
+      backgroundImage: 'url("' + imagePath + '")',
+      backgroundColor: '#fff',
+      backgroundPosition: 'center',
+      backgroundSize: 'cover'
+    });
+  });
+
+  var featuredCopy = {
+    'STRANGE TOOLS GOING ASEAN': 'Competition · Southeast Asia · Mar–May 2023',
+    "Bangkok's Strange Tools": 'Competition and exhibition · Nov 2022 – Feb 2023',
+    'Little Inventor Workshop': 'Recurring workshop · Grades 1–6 · 2 hrs 30 min',
+    'Watercraft: Build a Water Vehicle with SCAMPER': 'Workshop · TCDC Ubon Ratchathani · Sep 2026'
+  };
+
+  var featuredTitles = Object.keys(featuredCopy);
+
+  var grid = $('.learning-project-grid');
+  featuredTitles.forEach(function(title) {
+    var card = grid.find('.learning-project-card').filter(function() {
+      return $(this).find('h3').text().trim() === title;
+    }).first();
+    if (card.length) {
+      card.find('.learning-project-meta').text(featuredCopy[title]);
+      card.detach().prependTo(grid);
+    }
+  });
+
+  ['SparkPlus: Creative-thinking Assessments', 'Uselessland: Anyone Can Create'].forEach(function(title) {
+    var card = grid.find('.learning-project-card').filter(function() {
+      return $(this).find('h3').text().trim() === title;
+    }).first();
+    if (card.length) {
+      card.detach().prependTo(grid);
+    }
+  });
+
+  $('.learning-filter').removeClass('active');
+  $('.learning-filter[data-category="all"]').addClass('active');
+  $('#learning-year').val('all');
+
+  function filterLearningProjects() {
+    var visibleCount = 0;
+
+    $('.learning-project-card').each(function() {
+      var card = $(this);
+      var categoryMatch = activeCategory === 'all' || card.attr('data-category').split(' ').indexOf(activeCategory) !== -1;
+      var yearMatch = activeYear === 'all' || card.attr('data-year').split(' ').indexOf(activeYear) !== -1 ||
+        (card.attr('data-ongoing') === 'true' && Number(activeYear) >= Number(card.attr('data-year')));
+      var visible = categoryMatch && yearMatch;
+
+      card.toggle(visible);
+      if (visible) visibleCount++;
+    });
+
+    $('.learning-result-count').html('<strong>' + visibleCount + '</strong> ' + (visibleCount === 1 ? 'project' : 'projects'));
+  }
+
+  filterLearningProjects();
+
+  $('.learning-filter').on('click', function() {
+    $('.learning-filter').removeClass('active');
+    $(this).addClass('active');
+    activeCategory = $(this).attr('data-category');
+    filterLearningProjects();
+  });
+
+  $('#learning-year').on('change', function() {
+    activeYear = $(this).val();
+    filterLearningProjects();
+  });
+});
+(function () {
+  var user = "chayanon.sowanna";
+  var domain = "gmail" + "." + "com";
+  var links = document.querySelectorAll(".email-link");
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = "mailto:" + user + "@" + domain;
+  }
+})();
+</script>
+
+</body>
+</html>
