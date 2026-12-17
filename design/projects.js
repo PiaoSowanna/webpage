@@ -11,7 +11,26 @@ projects.controller('pro', function($scope){
   $scope.types = ['Commercial','Educational','Hospitality','Industrial','Residential','Furniture','Public Space'];
 
   $scope.designExperience = [
-    { name: 'Sansiri Residence', type: 'Residential', galleryCaption: 'R.01', description: 'Collaborator: PAON Architects' },
+    { name: 'Sansiri Residence', type: 'Residential', year: '2018', dateLabel: '2018', galleryCaption: 'R.01', description: 'Collaborator: PAON Architects' },
+    {
+      name: 'Skole og Aktivitetshus i Våler, Norway',
+      type: 'Educational',
+      year: '2017',
+      dateLabel: '2017',
+      description: 'Design competition · Collaborators: Rattanapon Monmahachinda, Sangchoke Sibunruang, Sutah Schonrungroj, Xin Li',
+      images: [
+        { image: 'img/educational/valer-competition-01.jpg?v=crop', contain: true },
+        { image: 'img/educational/valer-competition-02.jpg?v=crop', contain: true },
+        { image: 'img/educational/valer-competition-03.jpg?v=crop', contain: true }
+      ]
+    },
+    {
+      name: 'Finnskogen Design Competition',
+      type: 'Educational',
+      year: '2017',
+      dateLabel: '2017',
+      galleryCaption: 'E.02.Finnskogen Design Competition'
+    },
     {
       name: 'Patom Village: Eco-agriculture Learning Centre',
       type: 'Educational',
@@ -54,7 +73,7 @@ projects.controller('pro', function($scope){
       description: 'Collaborator: Dhrin Anantamongkolchai',
       summary: 'A freelance renovation in Bangkok, Thailand, creating a friendlier noodle shop in a low-ceilinged space shared with a second restaurant. The 100 sqm project included conceptual design, construction detailing and documentation, and construction inspection.'
     },
-    { name: 'CAMP: Japanese Curry Restaurant', type: 'Commercial', galleryCaption: 'C.01.CAMP' },
+    { name: 'CAMP: Japanese Curry Restaurant', type: 'Commercial', year: '2016', dateLabel: '2016', galleryCaption: 'C.01.CAMP' },
     {
       name: 'Japanese Barbecue Restaurant',
       type: 'Commercial',
@@ -213,6 +232,8 @@ projects.controller('pro', function($scope){
     {
       name: 'Nanotechnology Exhibition',
       type: 'Educational',
+      year: '2012',
+      dateLabel: '2012',
       images: [
         { image: 'img/educational/nanotechnology-zoning.jpg', contain: true, text: 'Zoning sketch' },
         { image: 'img/educational/nanotechnology-exhibit-plan.jpg', contain: true, text: 'Exhibit plan' },
@@ -278,6 +299,9 @@ projects.controller('pro', function($scope){
     {
       name: 'National Music Centre (Calgary, Canada)',
       type: 'Educational',
+      year: '2012',
+      years: ['2011', '2012'],
+      dateLabel: '2011–2012',
       url: 'https://haleysharpe.com',
       description: 'At Haley Sharpe Design',
       summary: 'Exhibition ideas developed during a design internship.'
@@ -285,6 +309,9 @@ projects.controller('pro', function($scope){
     {
       name: 'St Fagans National History Museum (Cardiff, UK)',
       type: 'Educational',
+      year: '2012',
+      years: ['2011', '2012'],
+      dateLabel: '2011–2012',
       url: 'https://haleysharpe.com',
       description: 'At Haley Sharpe Design',
       summary: 'Furniture drawings produced during a design internship.'
