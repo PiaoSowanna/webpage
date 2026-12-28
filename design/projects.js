@@ -117,7 +117,7 @@ projects.controller('pro', function($scope){
       ]
     },
     {
-      name: 'Ice-cream Shop',
+      name: 'Buono Ice-cream Shop',
       type: 'Commercial',
       year: '2007',
       dateLabel: '2007',
@@ -381,7 +381,10 @@ projects.controller('pro', function($scope){
       year: '2009',
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
-      description: 'At _ISM Interior Architecture'
+      description: 'At _ISM Interior Architecture',
+      images: [
+        { image: 'img/residential/nimmanaradi-vacation-residence.png', contain: true }
+      ]
     },
     {
       name: 'River Mansion Service Apartment',
@@ -389,7 +392,14 @@ projects.controller('pro', function($scope){
       year: '2009',
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
-      description: 'At _ISM Interior Architecture'
+      description: 'At _ISM Interior Architecture',
+      images: [
+        { image: 'img/residential/river-mansion-living-dining.jpg', contain: true },
+        { image: 'img/residential/river-mansion-view-02.jpg', contain: true },
+        { image: 'img/residential/river-mansion-bedroom-02.jpg', contain: true },
+        { image: 'img/residential/river-mansion-master-bathroom.jpg', contain: true },
+        { image: 'img/residential/river-mansion-master-bedroom.jpg', contain: true }
+      ]
     },
     {
       name: 'Issara@42 Service Apartment',
@@ -397,7 +407,13 @@ projects.controller('pro', function($scope){
       year: '2009',
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
-      description: 'At _ISM Interior Architecture'
+      description: 'At _ISM Interior Architecture',
+      images: [
+        '0361', '0425',
+        '0365', '0366', '0367', '0396'
+      ].map(function(number) {
+        return { image: 'img/residential/issara-42-P103' + number + '.jpg', contain: true };
+      })
     },
     {
       name: 'Madison Residence',
@@ -408,10 +424,15 @@ projects.controller('pro', function($scope){
       description: 'At _ISM Interior Architecture',
       summary: 'Work from conceptual design through construction drawings and construction inspection.',
       images: [
-        'L1050285', 'L1050289', 'L1050291', 'L1050303', 'L1050314', 'L1050319', 'P1020223'
-      ].map(function(name) {
-        return { image: 'img/residential/madison-' + name + '.jpg', contain: true };
-      })
+        { image: 'img/residential/madison-floor-plan.png', contain: true },
+        { image: 'img/residential/madison-living-bedroom.png', contain: true },
+        { image: 'img/residential/madison-L1050289.jpg', contain: true },
+        { image: 'img/residential/madison-L1050285.jpg', contain: true },
+        { image: 'img/residential/madison-P1020223.jpg', contain: true },
+        { image: 'img/residential/madison-L1050303.jpg', contain: true },
+        { image: 'img/residential/madison-dining-area.png', contain: true },
+        { image: 'img/residential/madison-L1050291.jpg', contain: true }
+      ]
     },
     {
       name: 'Assakul’s Residence',
@@ -517,12 +538,6 @@ projects.controller('pro', function($scope){
       text: '2012'
     },
     {
-      image: 'img/commercial/img29b.png',
-      caption: 'C.05',
-      type: 'Commercial',
-	    text: ''
-    },
-    {
       image: 'img/commercial/carine-01.jpg',
       caption: 'C.05',
       type: 'Commercial',
@@ -533,6 +548,12 @@ projects.controller('pro', function($scope){
       caption: 'C.05',
       type: 'Commercial',
       contain: true
+    },
+    {
+      image: 'img/commercial/img29b.png',
+      caption: 'C.05',
+      type: 'Commercial',
+	    text: ''
     },
     {
       image: 'img/commercial/wonder-planet-layout-02.jpg',
