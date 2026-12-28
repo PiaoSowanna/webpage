@@ -22,17 +22,15 @@ app.controller('FrontPageCarousel', function($scope){
     { imageL: siteRoot + 'img/home-timber-interior.jpg', imageP: siteRoot + 'img/home-timber-interior.jpg', caption: 'Timber interior with a dark ceiling' },
     { imageL: siteRoot + 'img/home-landscape-exterior.jpg', imageP: siteRoot + 'img/home-landscape-exterior.jpg', caption: 'Building exterior in a wooded landscape' },
     { imageL: siteRoot + 'img/home-library-interior.jpg', imageP: siteRoot + 'img/home-library-interior.jpg', caption: 'Library interior with a central courtyard' },
+    { imageL: siteRoot + 'design/img/educational/valer-competition-01.jpg?v=crop', imageP: siteRoot + 'design/img/educational/valer-competition-01.jpg?v=crop', caption: 'Aerial rendering of the Våler school and activity centre' },
+    { imageL: siteRoot + 'design/img/educational/valer-competition-03.jpg?v=crop', imageP: siteRoot + 'design/img/educational/valer-competition-03.jpg?v=crop', caption: 'Interior rendering of the Våler school and activity centre' },
     { imageL: siteRoot + 'img/Home carousel 05.png', imageP: siteRoot + 'img/Home carousel 05.png', caption: 'Sansiri Residence living room' },
     { imageL: siteRoot + 'design/img/commercial/img24b.png', imageP: siteRoot + 'design/img/commercial/img24b.png', caption: 'Neur Koo beef noodle restaurant' },
     { imageL: siteRoot + 'design/img/residential/img12b.jpg', imageP: siteRoot + 'design/img/residential/img12b.jpg', caption: 'Loft House living room' },
     { imageL: siteRoot + 'img/Home carousel 01.png', imageP: siteRoot + 'img/Home carousel 01.png', caption: 'Japanese Barbecue Restaurant interior' },
     { imageL: siteRoot + 'img/home-patom-exterior.png', imageP: siteRoot + 'img/home-patom-exterior.png', caption: 'Patom Village learning centre exterior' },
     { imageL: siteRoot + 'design/img/educational/img54b.png', imageP: siteRoot + 'design/img/educational/img54b.png', caption: 'Patom Village learning centre cafe' },
-    { imageL: siteRoot + 'img/home-uselessland-welcome.png', imageP: siteRoot + 'img/home-uselessland-welcome.png', caption: 'Uselessland: the land of unusual creativity' },
-    { imageL: siteRoot + 'learning/img/events/bkkdw-exhibition-photo.jpg', imageP: siteRoot + 'learning/img/events/bkkdw-exhibition-photo.jpg', caption: 'Bangkok Design Week exhibition' },
-    { imageL: siteRoot + 'img/home-team-workshop.jpg', imageP: siteRoot + 'img/home-team-workshop.jpg', caption: 'Participants at a team workshop' },
-    { imageL: siteRoot + 'img/home-uselessland-workshop-moments.jpg', imageP: siteRoot + 'img/home-uselessland-workshop-moments.jpg', caption: 'Participants sharing ideas at a workshop' },
-    { imageL: siteRoot + 'img/home-uselessland-workshop.jpg', imageP: siteRoot + 'img/home-uselessland-workshop.jpg', caption: 'Participants at a Uselessland workshop' }
+    { imageL: siteRoot + 'learning/img/events/bkkdw-exhibition-photo.jpg', imageP: siteRoot + 'learning/img/events/bkkdw-exhibition-photo.jpg', caption: 'Bangkok Design Week exhibition' }
   ];
 });
 
