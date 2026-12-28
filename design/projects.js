@@ -107,7 +107,7 @@ projects.controller('pro', function($scope){
       year: '2010',
       dateLabel: '2010',
       description: 'Nakorn Pratom, Thailand · 450 sqm',
-      summary: 'A low-cost building designed for natural ventilation and shade. Work included conceptual design, construction detailing and documentation, and project coordination through construction.',
+      summary: 'This low-cost building, which houses a fabric screen printing machine, is situated on the outskirts of Bangkok. Its orientation, natural ventilation and shading were considered to encourage a gentle breeze throughout the day while minimising glare and direct sunlight. I took care of the project from the beginning through completed construction, including conceptual design, construction detailing and documentation, and project coordination.',
       images: [
         { image: 'img/industrial/screen-printing-sketch.jpg' },
         { image: 'img/industrial/screen-printing-01.jpg' },
@@ -167,8 +167,8 @@ projects.controller('pro', function($scope){
       year: '2014',
       years: ['2012', '2013', '2014'],
       dateLabel: '2012–2014',
-      description: 'At National Science Museum',
-      summary: 'Served on procurement committees for medium-scale exhibitions and as committee secretary for large-scale projects, and assisted directors with exhibition and architectural design decisions for science exhibitions and museums across Thailand.',
+      description: 'Science centres · Team: National Science Museum and Pico (Thailand) PCL · Role: Design advisory',
+      summary: 'The 19,000 sqm Phrae centre is planned to combine exhibitions, learning facilities and outdoor attractions, providing scientific knowledge about farming in Northern Thailand to help raise farmers’ incomes. The 64,000 sqm Chiang Mai centre presents Lanna science and technology as a theme park with eight museums, outdoor attractions and entertainment facilities. I served on procurement committees for medium-scale exhibitions and as committee secretary for large-scale projects, and assisted directors with exhibition and architectural design decisions for science exhibitions and museums across Thailand.',
       images: [
         { image: 'img/educational/regional-science-centres.png', contain: true, text: 'Images: NSM and Pico Thailand' },
         { image: 'img/educational/toad-museum.jpg', contain: true, text: 'Image: LIFESTER' }
@@ -236,11 +236,14 @@ projects.controller('pro', function($scope){
       type: 'Educational',
       year: '2012',
       dateLabel: '2012',
+      description: 'Permanent exhibition · Pathum Thani, Thailand · 250 sqm · Team: National Science Museum and Tonkid Design Co., Ltd. · Role: Design advisory',
+      summary: 'Visitors journey from the ordinary world into the nanoscale and back again. The exhibition explores five messages: nanotechnology is all around us; nanoscale matter is too small to see with the naked eye and requires specialised research tools; its properties can change with size; nanoscience and nanotechnology enable countless innovations; and nanotechnology brings both benefits and drawbacks.',
       images: [
         { image: 'img/educational/nanotechnology-zoning.jpg', contain: true, text: 'Zoning sketch' },
         { image: 'img/educational/nanotechnology-exhibit-plan.jpg', contain: true, text: 'Exhibit plan' },
         { image: 'img/educational/nanotechnology-lighting-plan.jpg', contain: true, text: 'Lighting plan' },
         { image: 'img/educational/nanotechnology-overlay-plan.jpg', contain: true, text: 'Exhibit and lighting overlay' },
+        { image: 'img/educational/nanotechnology-perspectives.png', contain: true, text: 'Perspectives: Tonkid Design Co., Ltd.' },
         { image: 'img/educational/nanotechnology-exhibition.jpg', text: 'Image: NSM' }
       ]
     },
@@ -324,8 +327,8 @@ projects.controller('pro', function($scope){
       year: '2009',
       dateLabel: '2009',
       url: 'https://www.ldpalace.com',
-      description: 'At _ISM Interior Architecture',
-      summary: 'Furniture drawings developed with senior designers for interiors inspired by Marco Polo’s journey.',
+      description: 'At _ISM Interior Architecture · Korcula Island, Croatia · 600 sqm · Conceptual design and construction detailing',
+      summary: 'Inspired by Marco Polo’s journey, the rooms represent Venice, India, China, Arabia and Ceylon. Crafted wood, iron and stone are woven into the interiors to reflect the character of each place. I produced furniture drawings with senior designers, learning about material properties, furniture construction techniques, proportions and traditional styles.',
       galleryCaption: 'H.01'
     },
     {
@@ -335,8 +338,8 @@ projects.controller('pro', function($scope){
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
       url: 'https://www.sripanwa.com',
-      description: 'At _ISM Interior Architecture',
-      summary: 'Visual presentations, material selections and technical drawings for pool villas, under the supervision of senior designers.',
+      description: 'At _ISM Interior Architecture · Phuket Island, Thailand · 40 acres · Conceptual design and construction detailing · Team: Attayut Piravinich, Krit Visaijorn, Sorasak Boriboon and Chayanon Sowanna',
+      summary: 'Situated on Cape Panwa, Sri Panwa offers villas and hotel rooms with private infinity pools, as well as leasehold residences. Local materials and decorative elements were reinterpreted in a contemporary luxury setting, with traditional Thai craftsmanship applied carefully throughout. Under the supervision of senior designers, I prepared visual presentations, selected materials and produced a few technical drawings for the pool villas. I also interpreted local art and crafts to create contemporary interior elements.',
       galleryCaption: 'H.02'
     },
     {
@@ -381,7 +384,8 @@ projects.controller('pro', function($scope){
       year: '2009',
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
-      description: 'At _ISM Interior Architecture',
+      description: 'At _ISM Interior Architecture · Thailand · 50,000 sqm · Conceptual design',
+      summary: 'This mixed-use development comprises freehold semi-detached houses, swimming pools, gyms and a spa. The houses are arranged along canals, and the building walls are plastered with local clay.',
       images: [
         { image: 'img/residential/nimmanaradi-vacation-residence.png', contain: true }
       ]
@@ -422,7 +426,7 @@ projects.controller('pro', function($scope){
       years: ['2007', '2008', '2009'],
       dateLabel: '2007–2009',
       description: 'At _ISM Interior Architecture',
-      summary: 'Work from conceptual design through construction drawings and construction inspection.',
+      summary: 'This apartment in central Bangkok was prepared for the foreign business guests of a real estate company. Sliding panels allow it to transform from one bedroom to two, while adjustable shutter walls and fabrics of different thicknesses support air circulation and the needs of each space. Muted colours create a contemporary urban atmosphere. My work extended from conceptual design through construction drawings and construction inspection.',
       images: [
         { image: 'img/residential/madison-floor-plan.png', contain: true },
         { image: 'img/residential/madison-living-bedroom.png', contain: true },
@@ -437,11 +441,10 @@ projects.controller('pro', function($scope){
     {
       name: 'Assakul’s Residence',
       type: 'Residential',
-      year: '2009',
-      years: ['2007', '2008', '2009'],
-      dateLabel: '2007–2009',
+      year: '2008',
+      dateLabel: '2008',
       description: 'At _ISM Interior Architecture Workshop',
-      summary: 'Illustration and construction documentation for a residence in Thailand. The perspectives were hand drawn and painted in Photoshop, while elevations were produced in AutoCAD.',
+      summary: 'Designed for the extended Assakul family, the residence was developed around each family member’s functional needs and style. I prepared preliminary design illustrations and a few technical drawings. The perspectives were hand drawn and painted in Photoshop, while elevations were produced in AutoCAD.',
       images: [
         { image: 'img/residential/assakul-perspective-01.jpg', contain: true },
         { image: 'img/residential/assakul-perspective-02.jpg', contain: true },
